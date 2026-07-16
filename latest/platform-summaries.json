@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-07-15T09:17:22.862Z",
+  "datasetRevision": "20260714180000_traffic_durable_state",
+  "publicInventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
+  "platforms": [
+    {
+      "slug": "mercor",
+      "displayName": "Mercor",
+      "count": 235
+    },
+    {
+      "slug": "handshake",
+      "displayName": "Handshake",
+      "count": 22
+    },
+    {
+      "slug": "micro1",
+      "displayName": "Micro1",
+      "count": 184
+    },
+    {
+      "slug": "turing",
+      "displayName": "Turing",
+      "count": 2
+    },
+    {
+      "slug": "alignerr",
+      "displayName": "Alignerr",
+      "count": 0
+    }
+  ],
+  "pay": [
+    {
+      "slug": "mercor",
+      "label": "Mercor",
+      "pay": {
+        "n": 232,
+        "minHourly": 12.5,
+        "p25Hourly": 50,
+        "medianHourly": 85,
+        "p75Hourly": 100,
+        "maxHourly": 300
+      }
+    },
+    {
+      "slug": "handshake",
+      "label": "Handshake",
+      "pay": {
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "micro1",
+      "label": "Micro1",
+      "pay": {
+        "n": 159,
+        "minHourly": 2.5,
+        "p25Hourly": 47.5,
+        "medianHourly": 60,
+        "p75Hourly": 85,
+        "maxHourly": 182
+      }
+    },
+    {
+      "slug": "turing",
+      "label": "Turing",
+      "pay": {
+        "n": 2,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "alignerr",
+      "label": "Alignerr",
+      "pay": {
+        "n": 0,
+        "insufficient": true
+      }
+    }
+  ]
+}

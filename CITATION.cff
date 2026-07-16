@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite the canonical Specialist AI Work report."
+title: "Specialist AI Work public data"
+type: dataset
+authors:
+  - name: "PatchMedia"
+url: "https://specialistaiwork.com/ai-evaluator-work-report"
+date-released: "2026-07-15"
+version: "87e0f19cba37"

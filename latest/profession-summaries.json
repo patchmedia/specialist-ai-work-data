@@ -1,0 +1,141 @@
+{
+  "generatedAt": "2026-07-15T09:17:22.862Z",
+  "datasetRevision": "20260714180000_traffic_durable_state",
+  "publicInventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
+  "professions": [
+    {
+      "slug": "software",
+      "label": "Software engineering",
+      "count": 59
+    },
+    {
+      "slug": "legal",
+      "label": "Legal",
+      "count": 41
+    },
+    {
+      "slug": "medical",
+      "label": "Medical",
+      "count": 32
+    },
+    {
+      "slug": "finance",
+      "label": "Finance",
+      "count": 45
+    },
+    {
+      "slug": "writing",
+      "label": "Writing and editing",
+      "count": 6
+    },
+    {
+      "slug": "language",
+      "label": "Language and bilingual",
+      "count": 125
+    },
+    {
+      "slug": "research",
+      "label": "Research and academia",
+      "count": 54
+    },
+    {
+      "slug": "general",
+      "label": "General professional",
+      "count": 81
+    }
+  ],
+  "pay": [
+    {
+      "slug": "software",
+      "label": "Software engineering",
+      "pay": {
+        "n": 54,
+        "minHourly": 30,
+        "p25Hourly": 60.625,
+        "medianHourly": 75,
+        "p75Hourly": 95,
+        "maxHourly": 160
+      }
+    },
+    {
+      "slug": "legal",
+      "label": "Legal",
+      "pay": {
+        "n": 41,
+        "minHourly": 35,
+        "p25Hourly": 52.5,
+        "medianHourly": 92.5,
+        "p75Hourly": 117.5,
+        "maxHourly": 237.5
+      }
+    },
+    {
+      "slug": "medical",
+      "label": "Medical",
+      "pay": {
+        "n": 30,
+        "minHourly": 52.5,
+        "p25Hourly": 84.25,
+        "medianHourly": 100,
+        "p75Hourly": 127.25,
+        "maxHourly": 180
+      }
+    },
+    {
+      "slug": "finance",
+      "label": "Finance",
+      "pay": {
+        "n": 41,
+        "minHourly": 37,
+        "p25Hourly": 72.5,
+        "medianHourly": 100,
+        "p75Hourly": 120,
+        "maxHourly": 300
+      }
+    },
+    {
+      "slug": "writing",
+      "label": "Writing and editing",
+      "pay": {
+        "n": 5,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "language",
+      "label": "Language and bilingual",
+      "pay": {
+        "n": 105,
+        "minHourly": 13.315000000000001,
+        "p25Hourly": 21,
+        "medianHourly": 42,
+        "p75Hourly": 50,
+        "maxHourly": 182
+      }
+    },
+    {
+      "slug": "research",
+      "label": "Research and academia",
+      "pay": {
+        "n": 47,
+        "minHourly": 45,
+        "p25Hourly": 70,
+        "medianHourly": 85,
+        "p75Hourly": 95,
+        "maxHourly": 120
+      }
+    },
+    {
+      "slug": "general",
+      "label": "General professional",
+      "pay": {
+        "n": 70,
+        "minHourly": 2.5,
+        "p25Hourly": 48.125,
+        "medianHourly": 88,
+        "p75Hourly": 100,
+        "maxHourly": 185
+      }
+    }
+  ]
+}
