@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "reportingDate": "2026-07-15",
+  "datasetRevision": "20260716230000_ai_referral_aggregates",
+  "inventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
+  "findings": [
+    {
+      "id": "public-ready-opportunities",
+      "claim": "443 opportunities met the public-ready gate as of 2026-07-15.",
+      "value": 443,
+      "unit": "opportunities",
+      "sampleSize": 443,
+      "asOf": "2026-07-15",
+      "datasetRevision": "20260716230000_ai_referral_aggregates",
+      "inventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report"
+    },
+    {
+      "id": "hourly-pay-visibility",
+      "claim": "393 of 443 public-ready opportunities (89%) published parseable hourly pay as of 2026-07-15.",
+      "value": 89,
+      "unit": "percent",
+      "sampleSize": 443,
+      "asOf": "2026-07-15",
+      "datasetRevision": "20260716230000_ai_referral_aggregates",
+      "inventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report"
+    }
+  ]
+}
