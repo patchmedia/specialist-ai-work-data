@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "datasetRevision": "20260716230000_ai_referral_aggregates",
-  "publicInventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
+  "datasetRevision": "20260717030000_ranking_compounding",
+  "publicInventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
   "canonicalSite": "https://specialistaiwork.com",
   "methodologyUrl": "https://specialistaiwork.com/methodology",
   "reportUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
@@ -9,17 +9,17 @@
   "firstPublishedAt": "2026-06-30T00:00:00.000Z",
   "modifiedAt": "2026-07-15T09:17:22.862Z",
   "denominators": {
-    "publicReady": 443,
-    "parseablePay": 393
+    "publicReady": 442,
+    "parseablePay": 392
   },
   "stats": {
     "generatedAt": "2026-07-15T09:17:22.862Z",
-    "totalPublicReady": 443,
+    "totalPublicReady": 442,
     "byPlatform": [
       {
         "slug": "mercor",
         "displayName": "Mercor",
-        "count": 235
+        "count": 234
       },
       {
         "slug": "handshake",
@@ -61,7 +61,7 @@
       {
         "slug": "finance",
         "label": "Finance",
-        "count": 45
+        "count": 44
       },
       {
         "slug": "writing",
@@ -95,16 +95,16 @@
       }
     ],
     "payTransparency": {
-      "withParseablePay": 393,
-      "total": 443,
+      "withParseablePay": 392,
+      "total": 442,
       "percent": 89
     },
     "payTransparencyByPlatform": [
       {
         "key": "mercor",
         "label": "Mercor",
-        "withParseablePay": 232,
-        "total": 235,
+        "withParseablePay": 231,
+        "total": 234,
         "percent": 99,
         "insufficient": false
       },
@@ -169,8 +169,8 @@
       {
         "key": "finance",
         "label": "Finance",
-        "withParseablePay": 41,
-        "total": 45,
+        "withParseablePay": 40,
+        "total": 44,
         "percent": 91,
         "insufficient": false
       },
@@ -208,7 +208,7 @@
       }
     ],
     "payOverall": {
-      "n": 393,
+      "n": 392,
       "minHourly": 2.5,
       "p25Hourly": 47.5,
       "medianHourly": 70,
@@ -220,7 +220,7 @@
         "slug": "mercor",
         "label": "Mercor",
         "pay": {
-          "n": 232,
+          "n": 231,
           "minHourly": 12.5,
           "p25Hourly": 50,
           "medianHourly": 85,
@@ -306,11 +306,11 @@
         "slug": "finance",
         "label": "Finance",
         "pay": {
-          "n": 41,
+          "n": 40,
           "minHourly": 37,
-          "p25Hourly": 72.5,
+          "p25Hourly": 71.875,
           "medianHourly": 100,
-          "p75Hourly": 120,
+          "p75Hourly": 116.25,
           "maxHourly": 300
         }
       },
@@ -363,7 +363,7 @@
       {
         "key": "firm_hourly",
         "label": "Firm hourly pay",
-        "count": 393,
+        "count": 392,
         "percent": 89
       },
       {
@@ -416,22 +416,22 @@
       "maxCeiling": 300
     },
     "eligibility": {
-      "remoteCount": 437,
+      "remoteCount": 436,
       "usOrWorkAuthCautionCount": 82,
-      "locationShownCount": 443,
-      "structuredEligibilityCount": 437,
-      "total": 443
+      "locationShownCount": 442,
+      "structuredEligibilityCount": 436,
+      "total": 442
     },
     "freshness": {
       "latestCheckedAt": "2026-07-15T08:45:00.000Z",
       "distribution": {
-        "fresh": 421,
+        "fresh": 420,
         "needs_recheck": 22
       }
     },
     "listingAge": {
       "distribution": {
-        "0_7_days": 165,
+        "0_7_days": 164,
         "8_30_days": 278,
         "31_90_days": 0,
         "over_90_days": 0
@@ -452,7 +452,7 @@
     },
     "previousPeriod": {
       "available": false,
-      "currentCount": 443,
+      "currentCount": 442,
       "previousCount": null,
       "change": null
     },
@@ -509,9 +509,9 @@
       "canonicalUrl": "https://specialistaiwork.com/opportunities/accounting-expert-2",
       "platform": "mercor",
       "profession": "finance",
-      "payText": "$130-$160 / hour",
+      "payText": "$130 - $160 / hour",
       "payClassification": "firm_hourly",
-      "locationText": "Remote where available through Mercor",
+      "locationText": "Fully remote; independent contractor; H-1B and STEM OPT support unavailable",
       "remoteType": "Remote",
       "lastCheckedAt": "2026-07-15T06:55:00.000Z"
     },
@@ -655,7 +655,7 @@
       "profession": "language",
       "payText": "$30 / hour",
       "payClassification": "firm_hourly",
-      "locationText": "Remote where available through Mercor",
+      "locationText": "Fully remote; Egyptian Arabic and Egypt locale fit; independent contractor; H-1B and STEM OPT support unavailable",
       "remoteType": "Remote",
       "lastCheckedAt": "2026-07-15T05:00:00.000Z"
     },
@@ -667,7 +667,7 @@
       "profession": "language",
       "payText": "$38 / hour",
       "payClassification": "firm_hourly",
-      "locationText": "Remote where available through Mercor",
+      "locationText": "Fully remote; French language and France locale fit; independent contractor; H-1B and STEM OPT support unavailable",
       "remoteType": "Remote",
       "lastCheckedAt": "2026-07-15T05:00:00.000Z"
     },
@@ -679,7 +679,7 @@
       "profession": "language",
       "payText": "$38 / hour",
       "payClassification": "firm_hourly",
-      "locationText": "Remote where available through Mercor",
+      "locationText": "Fully remote; German language and Germany locale fit; independent contractor; H-1B and STEM OPT support unavailable",
       "remoteType": "Remote",
       "lastCheckedAt": "2026-07-15T05:00:00.000Z"
     },
@@ -691,7 +691,7 @@
       "profession": "language",
       "payText": "$30 / hour",
       "payClassification": "firm_hourly",
-      "locationText": "Remote where available through Mercor",
+      "locationText": "Fully remote; Turkish language and Turkey locale fit; independent contractor; H-1B and STEM OPT support unavailable",
       "remoteType": "Remote",
       "lastCheckedAt": "2026-07-15T05:00:00.000Z"
     },
@@ -5532,18 +5532,6 @@
       "lastCheckedAt": "2026-07-01T19:00:00.000Z"
     },
     {
-      "slug": "uk-based-investment-banking-m-a-specialists",
-      "title": "UK-Based Investment Banking M&A Specialists",
-      "canonicalUrl": "https://specialistaiwork.com/opportunities/uk-based-investment-banking-m-a-specialists",
-      "platform": "mercor",
-      "profession": "finance",
-      "payText": "$180 - $230 / hour",
-      "payClassification": "firm_hourly",
-      "locationText": "Fully remote; United Kingdom only, with the right to work in the United Kingdom",
-      "remoteType": "Remote",
-      "lastCheckedAt": "2026-07-10T00:00:00.000Z"
-    },
-    {
       "slug": "uk-based-marketing-analytics-specialists",
       "title": "UK-Based Marketing Analytics Specialists",
       "canonicalUrl": "https://specialistaiwork.com/opportunities/uk-based-marketing-analytics-specialists",
@@ -5784,5 +5772,5 @@
       "lastCheckedAt": "2026-07-01T19:00:00.000Z"
     }
   ],
-  "fingerprint": "6dece6d128ff12a63b8021b3567706e9816e7a3151e8d90ccc3bfa98980e3eb0"
+  "fingerprint": "bbc0a6cf75912a16477a7f8e0acde380f05a711592efac1c1dc10ecd975189a3"
 }

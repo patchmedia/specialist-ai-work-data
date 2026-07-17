@@ -1,0 +1,14 @@
+{
+  "reportingDate": "2026-07-15",
+  "sampleSize": 442,
+  "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+  "methodologyUrl": "https://specialistaiwork.com/methodology",
+  "findingsJsonUrl": "https://specialistaiwork.com/api/research/ai-work-findings.json",
+  "findingsCsvUrl": "https://specialistaiwork.com/api/research/ai-work-findings.csv",
+  "chartsJsonUrl": "https://specialistaiwork.com/api/research/ai-work-charts.json",
+  "embedUrl": "https://specialistaiwork.com/embed/ai-work-findings",
+  "citation": "Specialist AI Work. “AI evaluator work: pay and coverage report.” Updated 2026-07-15. https://specialistaiwork.com/ai-evaluator-work-report",
+  "embedHtml": "<iframe src=\"https://specialistaiwork.com/embed/ai-work-findings\" title=\"Specialist AI Work current research findings\" loading=\"lazy\" width=\"100%\" height=\"420\" style=\"border:1px solid #d7dce5;border-radius:12px\"></iframe>",
+  "backlinkRequired": false,
+  "followedLinkRequired": false
+}

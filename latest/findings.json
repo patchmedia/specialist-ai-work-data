@@ -1,32 +1,269 @@
 {
   "schemaVersion": 1,
   "reportingDate": "2026-07-15",
-  "datasetRevision": "20260716230000_ai_referral_aggregates",
-  "inventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
+  "datasetRevision": "20260717030000_ranking_compounding",
+  "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
   "findings": [
     {
-      "id": "public-ready-opportunities",
-      "claim": "443 opportunities met the public-ready gate as of 2026-07-15.",
-      "value": 443,
-      "unit": "opportunities",
-      "sampleSize": 443,
+      "sampleSize": 442,
+      "populationDescription": "Current public-ready opportunities in the Specialist AI Work tracker",
       "asOf": "2026-07-15",
-      "datasetRevision": "20260716230000_ai_referral_aggregates",
-      "inventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
       "methodologyUrl": "https://specialistaiwork.com/methodology",
-      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report"
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260717030000_ranking_compounding",
+      "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+      "sourceCoverage": [
+        "Mercor",
+        "Handshake",
+        "Micro1",
+        "Turing"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-07-15T09:17:22.862Z",
+      "id": "public-ready-opportunities",
+      "title": "Current public-ready inventory",
+      "claim": "442 opportunities met the public-ready gate as of 2026-07-15.",
+      "value": 442,
+      "unit": "opportunities"
     },
     {
+      "sampleSize": 442,
+      "populationDescription": "Current public-ready opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-07-15",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260717030000_ranking_compounding",
+      "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+      "sourceCoverage": [
+        "Mercor",
+        "Handshake",
+        "Micro1",
+        "Turing"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-07-15T09:17:22.862Z",
+      "id": "indexable-opportunities",
+      "title": "Indexable opportunity inventory",
+      "claim": "323 public-ready opportunity pages met the stricter indexability gate as of 2026-07-15.",
+      "value": 323,
+      "unit": "opportunities"
+    },
+    {
+      "sampleSize": 442,
+      "populationDescription": "Current public-ready opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-07-15",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260717030000_ranking_compounding",
+      "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+      "sourceCoverage": [
+        "Mercor",
+        "Handshake",
+        "Micro1",
+        "Turing"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-07-15T09:17:22.862Z",
+      "id": "platform-coverage",
+      "title": "Platform coverage",
+      "claim": "4 supported platforms had at least one current public-ready opportunity as of 2026-07-15.",
+      "value": 4,
+      "unit": "platforms"
+    },
+    {
+      "sampleSize": 442,
+      "populationDescription": "Current public-ready opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-07-15",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260717030000_ranking_compounding",
+      "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+      "sourceCoverage": [
+        "Mercor",
+        "Handshake",
+        "Micro1",
+        "Turing"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-07-15T09:17:22.862Z",
+      "id": "profession-coverage",
+      "title": "Profession coverage",
+      "claim": "8 tracked profession categories had at least one current public-ready opportunity as of 2026-07-15.",
+      "value": 8,
+      "unit": "profession categories"
+    },
+    {
+      "sampleSize": 442,
+      "populationDescription": "Current public-ready opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-07-15",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260717030000_ranking_compounding",
+      "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+      "sourceCoverage": [
+        "Mercor",
+        "Handshake",
+        "Micro1",
+        "Turing"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-07-15T09:17:22.862Z",
       "id": "hourly-pay-visibility",
-      "claim": "393 of 443 public-ready opportunities (89%) published parseable hourly pay as of 2026-07-15.",
+      "title": "Parseable hourly pay visibility",
+      "claim": "392 of 442 public-ready opportunities (89%) published parseable hourly pay as of 2026-07-15.",
       "value": 89,
       "unit": "percent",
-      "sampleSize": 443,
+      "numerator": 392,
+      "denominator": 442
+    },
+    {
+      "sampleSize": 442,
+      "populationDescription": "Current public-ready opportunities in the Specialist AI Work tracker",
       "asOf": "2026-07-15",
-      "datasetRevision": "20260716230000_ai_referral_aggregates",
-      "inventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
       "methodologyUrl": "https://specialistaiwork.com/methodology",
-      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report"
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260717030000_ranking_compounding",
+      "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+      "sourceCoverage": [
+        "Mercor",
+        "Handshake",
+        "Micro1",
+        "Turing"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-07-15T09:17:22.862Z",
+      "id": "location-signal-coverage",
+      "title": "Applicant-location signal coverage",
+      "claim": "442 of 442 public-ready opportunities showed applicant-location text as of 2026-07-15.",
+      "value": 442,
+      "unit": "opportunities",
+      "numerator": 442,
+      "denominator": 442
+    },
+    {
+      "sampleSize": 442,
+      "populationDescription": "Current public-ready opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-07-15",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260717030000_ranking_compounding",
+      "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+      "sourceCoverage": [
+        "Mercor",
+        "Handshake",
+        "Micro1",
+        "Turing"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-07-15T09:17:22.862Z",
+      "id": "language-role-coverage",
+      "title": "Language-role coverage",
+      "claim": "13 language-guide matches were present across 2 tracked languages as of 2026-07-15.",
+      "value": 13,
+      "unit": "language-guide matches"
+    },
+    {
+      "sampleSize": 392,
+      "populationDescription": "Current public-ready opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-07-15",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260717030000_ranking_compounding",
+      "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+      "sourceCoverage": [
+        "Mercor",
+        "Handshake",
+        "Micro1",
+        "Turing"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-07-15T09:17:22.862Z",
+      "id": "median-firm-hourly-pay",
+      "title": "Median firm hourly pay",
+      "claim": "Among 392 qualifying roles with firm hourly pay, the median was $70/hour and the interquartile range was $47.5-$100/hour as of 2026-07-15.",
+      "value": 70,
+      "unit": "USD per hour"
     }
-  ]
+  ],
+  "etag": "3dac9943c840375e538fb21266466ae6a62617784b341fc976824a2710bb9da4"
 }

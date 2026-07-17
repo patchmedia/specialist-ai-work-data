@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-15T09:17:22.862Z",
-  "datasetRevision": "20260716230000_ai_referral_aggregates",
-  "publicInventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
+  "datasetRevision": "20260717030000_ranking_compounding",
+  "publicInventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
   "professions": [
     {
       "slug": "software",
@@ -21,7 +21,7 @@
     {
       "slug": "finance",
       "label": "Finance",
-      "count": 45
+      "count": 44
     },
     {
       "slug": "writing",
@@ -85,11 +85,11 @@
       "slug": "finance",
       "label": "Finance",
       "pay": {
-        "n": 41,
+        "n": 40,
         "minHourly": 37,
-        "p25Hourly": 72.5,
+        "p25Hourly": 71.875,
         "medianHourly": 100,
-        "p75Hourly": 120,
+        "p75Hourly": 116.25,
         "maxHourly": 300
       }
     },

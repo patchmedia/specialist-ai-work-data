@@ -1,12 +1,12 @@
 {
   "generatedAt": "2026-07-15T09:17:22.862Z",
-  "datasetRevision": "20260716230000_ai_referral_aggregates",
-  "publicInventoryFingerprint": "4787a3a390b8f14223f2200ba90d30c7cb1163ea3c1048988aeb515c8fca14e2",
+  "datasetRevision": "20260717030000_ranking_compounding",
+  "publicInventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
   "platforms": [
     {
       "slug": "mercor",
       "displayName": "Mercor",
-      "count": 235
+      "count": 234
     },
     {
       "slug": "handshake",
@@ -34,7 +34,7 @@
       "slug": "mercor",
       "label": "Mercor",
       "pay": {
-        "n": 232,
+        "n": 231,
         "minHourly": 12.5,
         "p25Hourly": 50,
         "medianHourly": 85,

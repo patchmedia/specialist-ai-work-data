@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "status": "unavailable",
+  "reason": "A comparable prior public aggregate snapshot is not yet available in this stateless mirror generation step.",
+  "current": {
+    "reportingDate": "2026-07-15",
+    "publicReady": 442,
+    "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8"
+  }
+}

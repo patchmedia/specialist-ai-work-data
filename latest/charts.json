@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "reportingDate": "2026-07-15",
+  "datasetRevision": "20260717030000_ranking_compounding",
+  "inventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+  "methodologyUrl": "https://specialistaiwork.com/methodology",
+  "underlyingJsonUrl": "https://specialistaiwork.com/api/research/ai-work-charts.json",
+  "underlyingCsvUrl": "https://specialistaiwork.com/api/research/ai-work-findings.csv",
+  "citationUrl": "https://specialistaiwork.com/cite-specialist-ai-work",
+  "charts": [
+    {
+      "id": "platform-coverage",
+      "title": "Current public-ready opportunities by platform",
+      "caption": "Platform coverage across 442 public-ready opportunities as of 2026-07-15.",
+      "sampleSize": 442,
+      "unit": "opportunities",
+      "data": [
+        {
+          "key": "mercor",
+          "label": "Mercor",
+          "value": 234
+        },
+        {
+          "key": "handshake",
+          "label": "Handshake",
+          "value": 22
+        },
+        {
+          "key": "micro1",
+          "label": "Micro1",
+          "value": 184
+        },
+        {
+          "key": "turing",
+          "label": "Turing",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "profession-coverage",
+      "title": "Current public-ready opportunities by profession",
+      "caption": "Profession coverage across 442 public-ready opportunities as of 2026-07-15.",
+      "sampleSize": 442,
+      "unit": "opportunities",
+      "data": [
+        {
+          "key": "software",
+          "label": "Software engineering",
+          "value": 59
+        },
+        {
+          "key": "legal",
+          "label": "Legal",
+          "value": 41
+        },
+        {
+          "key": "medical",
+          "label": "Medical",
+          "value": 32
+        },
+        {
+          "key": "finance",
+          "label": "Finance",
+          "value": 44
+        },
+        {
+          "key": "writing",
+          "label": "Writing and editing",
+          "value": 6
+        },
+        {
+          "key": "language",
+          "label": "Language and bilingual",
+          "value": 125
+        },
+        {
+          "key": "research",
+          "label": "Research and academia",
+          "value": 54
+        },
+        {
+          "key": "general",
+          "label": "General professional",
+          "value": 81
+        }
+      ]
+    },
+    {
+      "id": "pay-classification",
+      "title": "Advertised pay classification",
+      "caption": "Pay classifications across 442 public-ready opportunities as of 2026-07-15; advertised maxima are not treated as typical earnings.",
+      "sampleSize": 442,
+      "unit": "opportunities",
+      "data": [
+        {
+          "key": "firm_hourly",
+          "label": "Firm hourly pay",
+          "value": 392
+        },
+        {
+          "key": "qualified_or_variable",
+          "label": "Variable/qualified pay",
+          "value": 0
+        },
+        {
+          "key": "advertised_ceiling",
+          "label": "Advertised ceiling",
+          "value": 22
+        },
+        {
+          "key": "non_hourly_salary_or_full_time",
+          "label": "Salary/full-time style pay",
+          "value": 1
+        },
+        {
+          "key": "pay_not_shown",
+          "label": "Pay not shown",
+          "value": 0
+        },
+        {
+          "key": "referral_bonus_or_reward_only",
+          "label": "Referral reward only",
+          "value": 0
+        },
+        {
+          "key": "suspicious_or_needs_review",
+          "label": "Needs pay review",
+          "value": 1
+        },
+        {
+          "key": "unparseable",
+          "label": "Needs pay review",
+          "value": 26
+        }
+      ]
+    },
+    {
+      "id": "language-coverage",
+      "title": "Language-role guide matches",
+      "caption": "Language-guide matches in the current public-ready inventory as of 2026-07-15. A listing can match more than one language guide.",
+      "sampleSize": 442,
+      "unit": "guide matches",
+      "data": [
+        {
+          "key": "spanish",
+          "label": "Spanish",
+          "value": 6
+        },
+        {
+          "key": "french",
+          "label": "French",
+          "value": 7
+        }
+      ]
+    }
+  ],
+  "etag": "0a1acd55f672ace8caaa478ed497a08cb551b167fa0915dff617a9c057927be6"
+}
