@@ -6,5 +6,6 @@ authors:
   - name: "PatchMedia"
 url: "https://specialistaiwork.com/ai-evaluator-work-report"
 repository-code: "https://github.com/patchmedia/specialist-ai-work-data"
+doi: "10.5281/zenodo.22064474"
 date-released: "2026-08-22"
 version: "2026-08-22.dd7c74b586e4"
