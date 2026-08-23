@@ -17,4 +17,14 @@ This archival package is aggregate-first. It contains no row-level provider list
 
 ## Rights
 
-Mixed rights; external publication requires final rights review. PatchMedia-authored documentation, taxonomy, analysis, metadata, and charts are proposed for CC BY 4.0. No license is granted over third-party names, trademarks, or underlying provider facts. Row-level provider-derived records are excluded. See RIGHTS.md.
+Status: **ready for publication under the conservative custom-rights policy**.
+
+This aggregate research package is published by PatchMedia for public reference, research, citation, and discovery. Users may link to and cite the record.
+
+No ownership is asserted over underlying third-party facts merely because they appear in aggregated calculations. No license or permission is granted over third-party names, trademarks, logos, provider materials, provider prose, or third-party databases, and no third-party endorsement or affiliation is implied.
+
+PatchMedia-authored documentation, analysis, classifications, visualizations, metadata, selection, and arrangement remain PatchMedia materials unless and until an explicit open license is separately declared. Factual values may be used to the extent permitted by applicable law. Attribution to Specialist AI Work / PatchMedia and the cited version or DOI is requested when the research object is cited or reused.
+
+The package is provided without warranty of completeness, market representativeness, continued job availability, pay, hiring, or provider accuracy. This rights statement is an operational publication policy, not legal advice.
+
+See `RIGHTS.md` for the immutable release rights contract.

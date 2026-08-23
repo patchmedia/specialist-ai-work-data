@@ -9,7 +9,11 @@
 - Keywords: AI evaluation; AI training; data annotation; remote work; RLHF; model evaluation; AI jobs; expert review
 - Related identifiers: https://specialistaiwork.com/ai-evaluator-work-report (is supplemented by); https://github.com/patchmedia/specialist-ai-work-data (is version of)
 - Default preview: README.md
-- Rights: add a custom mixed-rights statement matching RIGHTS.md; do not accept the default CC BY for the whole deposit
+- License type: custom
+- Custom license title: PatchMedia Aggregate Research Snapshot Terms — Version 1
+- Custom license description: Custom terms for public reference, research, linking, and citation that reserve PatchMedia materials and grant no rights over third-party names, trademarks, materials, prose, databases, or underlying facts.
+- Custom license link: https://github.com/patchmedia/specialist-ai-work-data/blob/main/releases/2026-08-22/dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722/RIGHTS.md
+- Additional standard license: none
 - DOI: do not reserve before final review
 - Cadence: monthly, plus material schema or methodology revisions
 

@@ -24,8 +24,8 @@
     },
     {
       "path": "data/ai-work-summary.json",
-      "sha256": "8ddb1c7f2c7a4203b5fc10f5d4bdfa4cb67ee2ac569e8abc239901e9699ecfa2",
-      "bytes": 12306
+      "sha256": "af8a579e3a97a954d7175fd44d6e88d7cb0b09061e2b4593b84259dbec711868",
+      "bytes": 13101
     },
     {
       "path": "data/charts.json",
@@ -64,8 +64,8 @@
     },
     {
       "path": "metadata/dataset-metadata.json",
-      "sha256": "6a8558ec52ddc64246f5cc9ca528fa39ceefb0ab879e194b226a7a419e6dbe9c",
-      "bytes": 2817
+      "sha256": "d9bf3b17ccf0bdeaa4d55ea44340fe3a06e1ab826abfb71dd298481c67036e28",
+      "bytes": 4547
     },
     {
       "path": "metadata/provenance.json",
@@ -79,33 +79,33 @@
     },
     {
       "path": "platforms/huggingface/README.md",
-      "sha256": "4a8fdfb6159faf7f9edbb32c192892898383eedcf0d2df63aa9c7845d73d1312",
-      "bytes": 2655
+      "sha256": "fb629e2a3a7db3f6713d2f147006299ad10ad7a43f8ff4512f943ad2261cf68a",
+      "bytes": 3464
     },
     {
       "path": "platforms/kaggle/dataset-metadata.json",
-      "sha256": "51fb9154fe77d6b33fe0771e6f6250a9071b23d81eb275c5cbc442e9d362623d",
-      "bytes": 1400
+      "sha256": "4db405f8e91a96fa04ffa1c57d99f61fa8353deaf18e94d38cfdfc801a3820ac",
+      "bytes": 2195
     },
     {
       "path": "platforms/kaggle/README.md",
-      "sha256": "d38c777358121e0ec026db3974a27c36f65bd9861ac660c38712926d6161111b",
-      "bytes": 1049
+      "sha256": "cb02e08e325f31c979b7161d457e70347985b8082983a7f3e270ad528ea8ec27",
+      "bytes": 1104
     },
     {
       "path": "platforms/zenodo/submission-metadata.md",
-      "sha256": "27037f2c3dc6ff39b3e0e765a676d7c68f5990ee014a26f025360a9a582a3994",
-      "bytes": 1416
+      "sha256": "e9015cc7bdac372a61ae9b2ced87a0cb4e73d01cbfaf0c038042a628ad885fab",
+      "bytes": 1857
     },
     {
       "path": "README.md",
-      "sha256": "0b937ffe000a9c58fa91073d4eb4291cf910b3273fc167ad8681e344c9bc98c3",
-      "bytes": 1641
+      "sha256": "64cdfbf1879c8d23f12d3f0eae34e8e49a61b2613b1dbacd30f0aea9f5b961f7",
+      "bytes": 2570
     },
     {
       "path": "RIGHTS.md",
-      "sha256": "6783588d090726b67c777cd0f8e60fe430d76909c0446283ec57c470e4439777",
-      "bytes": 804
+      "sha256": "ef79c72d98c382a826354f1d2094f40ed4046c44d60613a4c74f850f4c5cf315",
+      "bytes": 1729
     },
     {
       "path": "schema.md",

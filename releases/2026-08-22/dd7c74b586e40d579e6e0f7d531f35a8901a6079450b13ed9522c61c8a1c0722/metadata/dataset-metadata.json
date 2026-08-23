@@ -40,18 +40,30 @@
     "Row-level provider-derived records and provider expression are excluded."
   ],
   "rights": {
-    "status": "review_required",
-    "statement": "Mixed rights; external publication requires final rights review. PatchMedia-authored documentation, taxonomy, analysis, metadata, and charts are proposed for CC BY 4.0. No license is granted over third-party names, trademarks, or underlying provider facts. Row-level provider-derived records are excluded. See RIGHTS.md.",
-    "proposedPatchMediaLicense": "CC-BY-4.0",
+    "status": "custom_rights_ready",
+    "policyTitle": "PatchMedia Aggregate Research Snapshot Terms — Version 1",
+    "statement": "This aggregate research package is published by PatchMedia for public reference, research, citation, and discovery. Users may link to and cite the record.\n\nNo ownership is asserted over underlying third-party facts merely because they appear in aggregated calculations. No license or permission is granted over third-party names, trademarks, logos, provider materials, provider prose, or third-party databases, and no third-party endorsement or affiliation is implied.\n\nPatchMedia-authored documentation, analysis, classifications, visualizations, metadata, selection, and arrangement remain PatchMedia materials unless and until an explicit open license is separately declared. Factual values may be used to the extent permitted by applicable law. Attribution to Specialist AI Work / PatchMedia and the cited version or DOI is requested when the research object is cited or reused.\n\nThe package is provided without warranty of completeness, market representativeness, continued job availability, pay, hiring, or provider accuracy. This rights statement is an operational publication policy, not legal advice.",
+    "standardOpenLicense": null,
     "excludedRights": [
-      "third-party names and trademarks",
-      "underlying provider facts",
-      "provider expression"
+      "third-party names, trademarks, and logos",
+      "underlying third-party facts and databases",
+      "provider materials, prose, and other expression"
     ],
     "platformValues": {
-      "zenodo": "custom mixed-rights statement",
-      "kaggle": "other",
-      "huggingFace": "other"
+      "zenodo": {
+        "type": "custom",
+        "title": "PatchMedia Aggregate Research Snapshot Terms — Version 1",
+        "description": "Custom terms for public reference, research, linking, and citation that reserve PatchMedia materials and grant no rights over third-party names, trademarks, materials, prose, databases, or underlying facts.",
+        "link": "https://github.com/patchmedia/specialist-ai-work-data/blob/main/releases/2026-08-22/dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722/RIGHTS.md"
+      },
+      "kaggle": {
+        "license": "other"
+      },
+      "huggingFace": {
+        "license": "other",
+        "licenseName": "patchmedia-aggregate-research-snapshot-terms-v1",
+        "licenseLink": "https://github.com/patchmedia/specialist-ai-work-data/blob/main/releases/2026-08-22/dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722/RIGHTS.md"
+      }
     }
   }
 }

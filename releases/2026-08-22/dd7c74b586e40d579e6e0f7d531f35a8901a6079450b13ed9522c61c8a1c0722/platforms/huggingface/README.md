@@ -3,7 +3,7 @@ pretty_name: "Specialist AI Work — Remote AI Evaluation & Training Market Snap
 language:
 - en
 license: other
-license_name: mixed-rights-aggregate-only
+license_name: patchmedia-aggregate-research-snapshot-terms-v1
 license_link: https://github.com/patchmedia/specialist-ai-work-data/blob/main/releases/2026-08-22/dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722/RIGHTS.md
 size_categories:
 - n<1K
@@ -45,7 +45,13 @@ Generated deterministically from the canonical production dataset and matching f
 - Small pay samples are suppressed by the canonical methodology.
 - Row-level provider-derived records and provider expression are excluded.
 
-Mixed rights; external publication requires final rights review. PatchMedia-authored documentation, taxonomy, analysis, metadata, and charts are proposed for CC BY 4.0. No license is granted over third-party names, trademarks, or underlying provider facts. Row-level provider-derived records are excluded. See RIGHTS.md.
+This aggregate research package is published by PatchMedia for public reference, research, citation, and discovery. Users may link to and cite the record.
+
+No ownership is asserted over underlying third-party facts merely because they appear in aggregated calculations. No license or permission is granted over third-party names, trademarks, logos, provider materials, provider prose, or third-party databases, and no third-party endorsement or affiliation is implied.
+
+PatchMedia-authored documentation, analysis, classifications, visualizations, metadata, selection, and arrangement remain PatchMedia materials unless and until an explicit open license is separately declared. Factual values may be used to the extent permitted by applicable law. Attribution to Specialist AI Work / PatchMedia and the cited version or DOI is requested when the research object is cited or reused.
+
+The package is provided without warranty of completeness, market representativeness, continued job availability, pay, hiring, or provider accuracy. This rights statement is an operational publication policy, not legal advice.
 
 ## Citation
 
