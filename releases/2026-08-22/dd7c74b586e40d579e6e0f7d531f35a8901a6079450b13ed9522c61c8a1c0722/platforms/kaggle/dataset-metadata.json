@@ -1,0 +1,25 @@
+{
+  "title": "Remote AI Evaluation & Training Market Snapshot",
+  "subtitle": "Aggregate reviewed opportunity, pay, coverage, and freshness statistics",
+  "description": "A source-bounded snapshot of reviewed current remote AI evaluation, AI training, data annotation, and expert-review opportunities known to Specialist AI Work. It reports aggregate coverage, visible pay, professional fields, eligibility signals, freshness, and first-party findings. It is not a census of the full labor market and does not include row-level provider listings.\n\nRights: Mixed rights; external publication requires final rights review. PatchMedia-authored documentation, taxonomy, analysis, metadata, and charts are proposed for CC BY 4.0. No license is granted over third-party names, trademarks, or underlying provider facts. Row-level provider-derived records are excluded. See RIGHTS.md.",
+  "id": "patchmedia/ai-evaluation-training-market-snapshot",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "resources": [
+    {
+      "path": "data/ai-work-summary.csv",
+      "description": "Platform and profession coverage counts with denominators."
+    },
+    {
+      "path": "data/findings.csv",
+      "description": "Dated first-party findings with sample sizes."
+    },
+    {
+      "path": "data/ai-work-summary.json",
+      "description": "Full aggregate statistics and release identity."
+    }
+  ]
+}

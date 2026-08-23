@@ -1,32 +1,37 @@
 {
-  "generatedAt": "2026-07-15T09:17:22.862Z",
-  "datasetRevision": "20260717030000_ranking_compounding",
-  "publicInventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+  "generatedAt": "2026-08-22T19:38:39.739Z",
+  "datasetRevision": "20260719190000_jobposting_source_dates",
+  "publicInventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
   "platforms": [
     {
       "slug": "mercor",
       "displayName": "Mercor",
-      "count": 234
+      "count": 144
     },
     {
       "slug": "handshake",
       "displayName": "Handshake",
-      "count": 22
+      "count": 0
     },
     {
       "slug": "micro1",
       "displayName": "Micro1",
-      "count": 184
+      "count": 155
     },
     {
       "slug": "turing",
       "displayName": "Turing",
-      "count": 2
+      "count": 0
     },
     {
       "slug": "alignerr",
       "displayName": "Alignerr",
       "count": 0
+    },
+    {
+      "slug": "sme-careers",
+      "displayName": "SME Careers",
+      "count": 224
     }
   ],
   "pay": [
@@ -34,12 +39,12 @@
       "slug": "mercor",
       "label": "Mercor",
       "pay": {
-        "n": 231,
+        "n": 144,
         "minHourly": 12.5,
-        "p25Hourly": 50,
-        "medianHourly": 85,
-        "p75Hourly": 100,
-        "maxHourly": 300
+        "p25Hourly": 63.75,
+        "medianHourly": 93.5,
+        "p75Hourly": 110,
+        "maxHourly": 180
       }
     },
     {
@@ -54,19 +59,19 @@
       "slug": "micro1",
       "label": "Micro1",
       "pay": {
-        "n": 159,
+        "n": 136,
         "minHourly": 2.5,
-        "p25Hourly": 47.5,
-        "medianHourly": 60,
-        "p75Hourly": 85,
-        "maxHourly": 182
+        "p25Hourly": 49.625,
+        "medianHourly": 75,
+        "p75Hourly": 98,
+        "maxHourly": 200
       }
     },
     {
       "slug": "turing",
       "label": "Turing",
       "pay": {
-        "n": 2,
+        "n": 0,
         "insufficient": true
       }
     },
@@ -75,6 +80,14 @@
       "label": "Alignerr",
       "pay": {
         "n": 0,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "sme-careers",
+      "label": "SME Careers",
+      "pay": {
+        "n": 2,
         "insufficient": true
       }
     }

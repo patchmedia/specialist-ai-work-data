@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "immutable": true,
+  "releasePath": "releases/2026-08-22/dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722",
+  "generatedDate": "2026-08-22T19:38:39.739Z",
+  "reportingDate": "2026-08-22",
+  "version": "2026-08-22.dd7c74b586e4",
+  "datasetFingerprint": "dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722",
+  "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+  "source": {
+    "dataset": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+    "findings": "https://specialistaiwork.com/api/research/ai-work-findings.json"
+  },
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "sha256": "8c999527dc7ac9d6b76acff8f6d6c7b44bc1c2d6bd38a50c5f9c61bdfac9334b",
+      "bytes": 437
+    },
+    {
+      "path": "data/ai-work-summary.csv",
+      "sha256": "28a85137c21cb106f5155ffacaaee8ecfa36dc701331e8e304d5ae46e780ae5f",
+      "bytes": 1860
+    },
+    {
+      "path": "data/ai-work-summary.json",
+      "sha256": "8ddb1c7f2c7a4203b5fc10f5d4bdfa4cb67ee2ac569e8abc239901e9699ecfa2",
+      "bytes": 12306
+    },
+    {
+      "path": "data/charts.json",
+      "sha256": "0a8983acbb149417bceedf619dc2d703c80723d20f8c94c375b28ca7f9c2fea4",
+      "bytes": 4337
+    },
+    {
+      "path": "data/findings.csv",
+      "sha256": "c7da044257f139b2fd253ffb309f4250deff5e63b60430df45bf26be33ee37f7",
+      "bytes": 4616
+    },
+    {
+      "path": "data/findings.json",
+      "sha256": "bb53d4e2c618acfaacfec95f9c944e7053001c77aec99c2ddab950ee2ca0ee77",
+      "bytes": 9955
+    },
+    {
+      "path": "data/platform-summaries.json",
+      "sha256": "92748f7ae091ccfbbcd54ec74d507c12365612b4275df3158439baafc19eb25a",
+      "bytes": 2895
+    },
+    {
+      "path": "data/profession-summaries.json",
+      "sha256": "e41d18d38a50cb4623c314bc3513f086de28997b73f68f2d4649f4064b5a8480",
+      "bytes": 4308
+    },
+    {
+      "path": "limitations.md",
+      "sha256": "b4fd190faae85e942a87ab7ad323b5f78e51fabbc3d3af5739468f19ab757546",
+      "bytes": 309
+    },
+    {
+      "path": "metadata/data-dictionary.csv",
+      "sha256": "04718e40e8f659344d4bd36ef61fa9b7c1195f658786ab673dba4efea58eb070",
+      "bytes": 827
+    },
+    {
+      "path": "metadata/dataset-metadata.json",
+      "sha256": "6a8558ec52ddc64246f5cc9ca528fa39ceefb0ab879e194b226a7a419e6dbe9c",
+      "bytes": 2817
+    },
+    {
+      "path": "metadata/provenance.json",
+      "sha256": "7c03626295c83f530bb29b66851a3b90830d8eeaaca30c70b15ceacbe0785bc5",
+      "bytes": 839
+    },
+    {
+      "path": "methodology.md",
+      "sha256": "74c11312281ec6bc57e7dccf41f7cb033641592449dd0cd2cccda6d0a3849c46",
+      "bytes": 410
+    },
+    {
+      "path": "platforms/huggingface/README.md",
+      "sha256": "4a8fdfb6159faf7f9edbb32c192892898383eedcf0d2df63aa9c7845d73d1312",
+      "bytes": 2655
+    },
+    {
+      "path": "platforms/kaggle/dataset-metadata.json",
+      "sha256": "51fb9154fe77d6b33fe0771e6f6250a9071b23d81eb275c5cbc442e9d362623d",
+      "bytes": 1400
+    },
+    {
+      "path": "platforms/kaggle/README.md",
+      "sha256": "d38c777358121e0ec026db3974a27c36f65bd9861ac660c38712926d6161111b",
+      "bytes": 1049
+    },
+    {
+      "path": "platforms/zenodo/submission-metadata.md",
+      "sha256": "27037f2c3dc6ff39b3e0e765a676d7c68f5990ee014a26f025360a9a582a3994",
+      "bytes": 1416
+    },
+    {
+      "path": "README.md",
+      "sha256": "0b937ffe000a9c58fa91073d4eb4291cf910b3273fc167ad8681e344c9bc98c3",
+      "bytes": 1641
+    },
+    {
+      "path": "RIGHTS.md",
+      "sha256": "6783588d090726b67c777cd0f8e60fe430d76909c0446283ec57c470e4439777",
+      "bytes": 804
+    },
+    {
+      "path": "schema.md",
+      "sha256": "178d516736ea2629dcea6a9cf4310407876ad9bfcefdccd576a5f9244eb20816",
+      "bytes": 499
+    }
+  ]
+}

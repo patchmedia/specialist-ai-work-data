@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "datasetRevision": "20260719190000_jobposting_source_dates",
+  "datasetFingerprint": "dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722",
+  "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+  "reportingDate": "2026-08-22",
+  "modifiedAt": "2026-08-22T19:38:39.739Z",
+  "denominators": {
+    "publicReady": 523,
+    "parseablePay": 282
+  },
+  "stats": {
+    "generatedAt": "2026-08-22T19:38:39.739Z",
+    "totalPublicReady": 523,
+    "byPlatform": [
+      {
+        "slug": "mercor",
+        "displayName": "Mercor",
+        "count": 144
+      },
+      {
+        "slug": "handshake",
+        "displayName": "Handshake",
+        "count": 0
+      },
+      {
+        "slug": "micro1",
+        "displayName": "Micro1",
+        "count": 155
+      },
+      {
+        "slug": "turing",
+        "displayName": "Turing",
+        "count": 0
+      },
+      {
+        "slug": "alignerr",
+        "displayName": "Alignerr",
+        "count": 0
+      },
+      {
+        "slug": "sme-careers",
+        "displayName": "SME Careers",
+        "count": 224
+      }
+    ],
+    "byProfession": [
+      {
+        "slug": "software",
+        "label": "Software engineering",
+        "count": 87
+      },
+      {
+        "slug": "legal",
+        "label": "Legal",
+        "count": 50
+      },
+      {
+        "slug": "medical",
+        "label": "Medical",
+        "count": 33
+      },
+      {
+        "slug": "finance",
+        "label": "Finance",
+        "count": 32
+      },
+      {
+        "slug": "writing",
+        "label": "Writing and editing",
+        "count": 7
+      },
+      {
+        "slug": "language",
+        "label": "Language and bilingual",
+        "count": 176
+      },
+      {
+        "slug": "research",
+        "label": "Research and academia",
+        "count": 69
+      },
+      {
+        "slug": "general",
+        "label": "General professional",
+        "count": 69
+      }
+    ],
+    "byLanguage": [
+      {
+        "language": "Spanish",
+        "count": 10
+      },
+      {
+        "language": "French",
+        "count": 8
+      }
+    ],
+    "payTransparency": {
+      "withParseablePay": 282,
+      "total": 523,
+      "percent": 54
+    },
+    "payTransparencyByPlatform": [
+      {
+        "key": "mercor",
+        "label": "Mercor",
+        "withParseablePay": 144,
+        "total": 144,
+        "percent": 100,
+        "insufficient": false
+      },
+      {
+        "key": "handshake",
+        "label": "Handshake",
+        "withParseablePay": 0,
+        "total": 0,
+        "percent": null,
+        "insufficient": true
+      },
+      {
+        "key": "micro1",
+        "label": "Micro1",
+        "withParseablePay": 136,
+        "total": 155,
+        "percent": 88,
+        "insufficient": false
+      },
+      {
+        "key": "turing",
+        "label": "Turing",
+        "withParseablePay": 0,
+        "total": 0,
+        "percent": null,
+        "insufficient": true
+      },
+      {
+        "key": "alignerr",
+        "label": "Alignerr",
+        "withParseablePay": 0,
+        "total": 0,
+        "percent": null,
+        "insufficient": true
+      },
+      {
+        "key": "sme-careers",
+        "label": "SME Careers",
+        "withParseablePay": 2,
+        "total": 224,
+        "percent": 1,
+        "insufficient": false
+      }
+    ],
+    "payTransparencyByProfession": [
+      {
+        "key": "software",
+        "label": "Software engineering",
+        "withParseablePay": 37,
+        "total": 87,
+        "percent": 43,
+        "insufficient": false
+      },
+      {
+        "key": "legal",
+        "label": "Legal",
+        "withParseablePay": 42,
+        "total": 50,
+        "percent": 84,
+        "insufficient": false
+      },
+      {
+        "key": "medical",
+        "label": "Medical",
+        "withParseablePay": 23,
+        "total": 33,
+        "percent": 70,
+        "insufficient": false
+      },
+      {
+        "key": "finance",
+        "label": "Finance",
+        "withParseablePay": 24,
+        "total": 32,
+        "percent": 75,
+        "insufficient": false
+      },
+      {
+        "key": "writing",
+        "label": "Writing and editing",
+        "withParseablePay": 5,
+        "total": 7,
+        "percent": null,
+        "insufficient": true
+      },
+      {
+        "key": "language",
+        "label": "Language and bilingual",
+        "withParseablePay": 54,
+        "total": 176,
+        "percent": 31,
+        "insufficient": false
+      },
+      {
+        "key": "research",
+        "label": "Research and academia",
+        "withParseablePay": 44,
+        "total": 69,
+        "percent": 64,
+        "insufficient": false
+      },
+      {
+        "key": "general",
+        "label": "General professional",
+        "withParseablePay": 53,
+        "total": 69,
+        "percent": 77,
+        "insufficient": false
+      }
+    ],
+    "payOverall": {
+      "n": 282,
+      "minHourly": 2.5,
+      "p25Hourly": 50.625,
+      "medianHourly": 83.25,
+      "p75Hourly": 105,
+      "maxHourly": 200
+    },
+    "payByPlatform": [
+      {
+        "slug": "mercor",
+        "label": "Mercor",
+        "pay": {
+          "n": 144,
+          "minHourly": 12.5,
+          "p25Hourly": 63.75,
+          "medianHourly": 93.5,
+          "p75Hourly": 110,
+          "maxHourly": 180
+        }
+      },
+      {
+        "slug": "handshake",
+        "label": "Handshake",
+        "pay": {
+          "n": 0,
+          "insufficient": true
+        }
+      },
+      {
+        "slug": "micro1",
+        "label": "Micro1",
+        "pay": {
+          "n": 136,
+          "minHourly": 2.5,
+          "p25Hourly": 49.625,
+          "medianHourly": 75,
+          "p75Hourly": 98,
+          "maxHourly": 200
+        }
+      },
+      {
+        "slug": "turing",
+        "label": "Turing",
+        "pay": {
+          "n": 0,
+          "insufficient": true
+        }
+      },
+      {
+        "slug": "alignerr",
+        "label": "Alignerr",
+        "pay": {
+          "n": 0,
+          "insufficient": true
+        }
+      },
+      {
+        "slug": "sme-careers",
+        "label": "SME Careers",
+        "pay": {
+          "n": 2,
+          "insufficient": true
+        }
+      }
+    ],
+    "payByProfession": [
+      {
+        "slug": "software",
+        "label": "Software engineering",
+        "pay": {
+          "n": 37,
+          "minHourly": 40,
+          "p25Hourly": 75,
+          "medianHourly": 90,
+          "p75Hourly": 100,
+          "maxHourly": 160
+        }
+      },
+      {
+        "slug": "legal",
+        "label": "Legal",
+        "pay": {
+          "n": 42,
+          "minHourly": 35,
+          "p25Hourly": 79.375,
+          "medianHourly": 113.75,
+          "p75Hourly": 145,
+          "maxHourly": 180
+        }
+      },
+      {
+        "slug": "medical",
+        "label": "Medical",
+        "pay": {
+          "n": 23,
+          "minHourly": 52.5,
+          "p25Hourly": 80,
+          "medianHourly": 90,
+          "p75Hourly": 110,
+          "maxHourly": 180
+        }
+      },
+      {
+        "slug": "finance",
+        "label": "Finance",
+        "pay": {
+          "n": 24,
+          "minHourly": 45,
+          "p25Hourly": 63.75,
+          "medianHourly": 97.5,
+          "p75Hourly": 100,
+          "maxHourly": 182
+        }
+      },
+      {
+        "slug": "writing",
+        "label": "Writing and editing",
+        "pay": {
+          "n": 5,
+          "insufficient": true
+        }
+      },
+      {
+        "slug": "language",
+        "label": "Language and bilingual",
+        "pay": {
+          "n": 54,
+          "minHourly": 12.5,
+          "p25Hourly": 27.65625,
+          "medianHourly": 49.3025,
+          "p75Hourly": 67.5,
+          "maxHourly": 182
+        }
+      },
+      {
+        "slug": "research",
+        "label": "Research and academia",
+        "pay": {
+          "n": 44,
+          "minHourly": 45,
+          "p25Hourly": 82.5,
+          "medianHourly": 95,
+          "p75Hourly": 115,
+          "maxHourly": 120
+        }
+      },
+      {
+        "slug": "general",
+        "label": "General professional",
+        "pay": {
+          "n": 53,
+          "minHourly": 2.5,
+          "p25Hourly": 47.5,
+          "medianHourly": 75,
+          "p75Hourly": 100,
+          "maxHourly": 170
+        }
+      }
+    ],
+    "payClassifications": [
+      {
+        "key": "firm_hourly",
+        "label": "Firm hourly pay",
+        "count": 282,
+        "percent": 54
+      },
+      {
+        "key": "qualified_or_variable",
+        "label": "Variable/qualified pay",
+        "count": 0,
+        "percent": 0
+      },
+      {
+        "key": "advertised_ceiling",
+        "label": "Advertised ceiling",
+        "count": 222,
+        "percent": 42
+      },
+      {
+        "key": "non_hourly_salary_or_full_time",
+        "label": "Salary/full-time style pay",
+        "count": 0,
+        "percent": 0
+      },
+      {
+        "key": "fixed_or_project",
+        "label": "Fixed/project pay",
+        "count": 0,
+        "percent": 0
+      },
+      {
+        "key": "pay_not_shown",
+        "label": "Pay not shown",
+        "count": 0,
+        "percent": 0
+      },
+      {
+        "key": "referral_bonus_or_reward_only",
+        "label": "Referral reward only",
+        "count": 0,
+        "percent": 0
+      },
+      {
+        "key": "suspicious_or_needs_review",
+        "label": "Needs pay review",
+        "count": 0,
+        "percent": 0
+      },
+      {
+        "key": "unparseable",
+        "label": "Needs pay review",
+        "count": 19,
+        "percent": 4
+      }
+    ],
+    "advertisedCeilings": {
+      "count": 222,
+      "minCeiling": 3,
+      "medianCeiling": 55,
+      "maxCeiling": 150
+    },
+    "eligibility": {
+      "remoteCount": 521,
+      "usOrWorkAuthCautionCount": 117,
+      "locationShownCount": 523,
+      "structuredEligibilityCount": 523,
+      "total": 523
+    },
+    "freshness": {
+      "latestCheckedAt": "2026-08-22T19:30:41.560Z",
+      "distribution": {
+        "fresh": 320,
+        "needs_recheck": 73,
+        "possibly_stale": 130
+      }
+    },
+    "listingAge": {
+      "distribution": {
+        "0_7_days": 44,
+        "8_30_days": 35,
+        "31_90_days": 444,
+        "over_90_days": 0
+      },
+      "medianDays": 34
+    },
+    "opportunityLifespan": {
+      "completeSamples": 0,
+      "medianDays": null,
+      "insufficient": true
+    },
+    "inventoryChanges": {
+      "windowDays": 30,
+      "historyAvailable": false,
+      "newCount": 0,
+      "changedCount": 0,
+      "removedCount": 0
+    },
+    "previousPeriod": {
+      "available": false,
+      "currentCount": 523,
+      "previousCount": null,
+      "change": null
+    },
+    "methodology": [
+      "Source is a single independent tracker (Specialist AI Work), not a market-wide wage survey.",
+      "Pay wording comes from provider pages and is interpreted conservatively; vague, non-hourly, referral-reward, and suspicious amounts do not count as firm hourly pay.",
+      "Firm hourly rates, variable or qualified pay, advertised ceilings, salary/full-time pay, and unknown pay are classified separately.",
+      "Some platforms advertise pay as a ceiling (\"up to $X/hour\"); these are reported separately as advertised ceilings, not mixed into firm hourly rates.",
+      "Statistics include only reviewed listings that are currently published.",
+      "Pay results based on fewer than 10 qualifying roles are shown as insufficient rather than a number.",
+      "Listings can change after they were last checked."
+    ]
+  },
+  "canonicalReport": "https://specialistaiwork.com/ai-evaluator-work-report",
+  "methodology": "https://specialistaiwork.com/methodology",
+  "limitations": [
+    "One independent tracker, not the complete AI labor market.",
+    "Provider listings can change after review.",
+    "Advertised ceilings are not typical earnings.",
+    "Small pay samples are suppressed by the canonical methodology.",
+    "Row-level provider-derived records and provider expression are excluded."
+  ],
+  "rights": "Mixed rights; external publication requires final rights review. PatchMedia-authored documentation, taxonomy, analysis, metadata, and charts are proposed for CC BY 4.0. No license is granted over third-party names, trademarks, or underlying provider facts. Row-level provider-derived records are excluded. See RIGHTS.md."
+}

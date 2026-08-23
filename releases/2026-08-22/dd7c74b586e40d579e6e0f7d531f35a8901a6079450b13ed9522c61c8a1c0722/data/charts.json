@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "reportingDate": "2026-08-22",
+  "datasetRevision": "20260719190000_jobposting_source_dates",
+  "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+  "methodologyUrl": "https://specialistaiwork.com/methodology",
+  "underlyingJsonUrl": "https://specialistaiwork.com/api/research/ai-work-charts.json",
+  "underlyingCsvUrl": "https://specialistaiwork.com/api/research/ai-work-findings.csv",
+  "citationUrl": "https://specialistaiwork.com/cite-specialist-ai-work",
+  "charts": [
+    {
+      "id": "platform-coverage",
+      "title": "Current reviewed opportunities by platform",
+      "caption": "Platform coverage across 523 current reviewed opportunities as of 2026-08-22.",
+      "sampleSize": 523,
+      "unit": "opportunities",
+      "data": [
+        {
+          "key": "mercor",
+          "label": "Mercor",
+          "value": 144
+        },
+        {
+          "key": "micro1",
+          "label": "Micro1",
+          "value": 155
+        },
+        {
+          "key": "sme-careers",
+          "label": "SME Careers",
+          "value": 224
+        }
+      ]
+    },
+    {
+      "id": "profession-coverage",
+      "title": "Current reviewed opportunities by profession",
+      "caption": "Profession coverage across 523 current reviewed opportunities as of 2026-08-22.",
+      "sampleSize": 523,
+      "unit": "opportunities",
+      "data": [
+        {
+          "key": "software",
+          "label": "Software engineering",
+          "value": 87
+        },
+        {
+          "key": "legal",
+          "label": "Legal",
+          "value": 50
+        },
+        {
+          "key": "medical",
+          "label": "Medical",
+          "value": 33
+        },
+        {
+          "key": "finance",
+          "label": "Finance",
+          "value": 32
+        },
+        {
+          "key": "writing",
+          "label": "Writing and editing",
+          "value": 7
+        },
+        {
+          "key": "language",
+          "label": "Language and bilingual",
+          "value": 176
+        },
+        {
+          "key": "research",
+          "label": "Research and academia",
+          "value": 69
+        },
+        {
+          "key": "general",
+          "label": "General professional",
+          "value": 69
+        }
+      ]
+    },
+    {
+      "id": "pay-classification",
+      "title": "How advertised pay is described",
+      "caption": "Pay descriptions across 523 current reviewed opportunities as of 2026-08-22; advertised maxima are not treated as typical earnings.",
+      "sampleSize": 523,
+      "unit": "opportunities",
+      "data": [
+        {
+          "key": "firm_hourly",
+          "label": "Firm hourly pay",
+          "value": 282
+        },
+        {
+          "key": "qualified_or_variable",
+          "label": "Variable/qualified pay",
+          "value": 0
+        },
+        {
+          "key": "advertised_ceiling",
+          "label": "Advertised ceiling",
+          "value": 222
+        },
+        {
+          "key": "non_hourly_salary_or_full_time",
+          "label": "Salary/full-time style pay",
+          "value": 0
+        },
+        {
+          "key": "fixed_or_project",
+          "label": "Fixed/project pay",
+          "value": 0
+        },
+        {
+          "key": "pay_not_shown",
+          "label": "Pay not shown",
+          "value": 0
+        },
+        {
+          "key": "referral_bonus_or_reward_only",
+          "label": "Referral reward only",
+          "value": 0
+        },
+        {
+          "key": "suspicious_or_needs_review",
+          "label": "Needs pay review",
+          "value": 0
+        },
+        {
+          "key": "unparseable",
+          "label": "Needs pay review",
+          "value": 19
+        }
+      ]
+    },
+    {
+      "id": "language-coverage",
+      "title": "Language-role guide matches",
+      "caption": "Language-guide matches among current reviewed roles as of 2026-08-22. A listing can match more than one language guide.",
+      "sampleSize": 523,
+      "unit": "guide matches",
+      "data": [
+        {
+          "key": "spanish",
+          "label": "Spanish",
+          "value": 10
+        },
+        {
+          "key": "french",
+          "label": "French",
+          "value": 8
+        }
+      ]
+    }
+  ],
+  "etag": "e475da4e00a8545f486cdf4f73dd612d083757a2e2c7c63953dc65f7eba6e457"
+}

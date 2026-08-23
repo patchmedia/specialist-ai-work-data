@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this dataset, cite the canonical Specialist AI Work report."
-title: "Specialist AI Work public data"
+message: "If you use this dataset, cite this version and the canonical Specialist AI Work report."
+title: "Specialist AI Work — Remote AI Evaluation & Training Market Snapshot"
 type: dataset
 authors:
   - name: "PatchMedia"
 url: "https://specialistaiwork.com/ai-evaluator-work-report"
-date-released: "2026-07-15"
-version: "bbc0a6cf7591"
+repository-code: "https://github.com/patchmedia/specialist-ai-work-data"
+date-released: "2026-08-22"
+version: "2026-08-22.dd7c74b586e4"

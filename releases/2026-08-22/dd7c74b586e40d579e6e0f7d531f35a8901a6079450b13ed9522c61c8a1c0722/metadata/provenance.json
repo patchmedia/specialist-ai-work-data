@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "canonicalDatasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+  "canonicalFindingsUrl": "https://specialistaiwork.com/api/research/ai-work-findings.json",
+  "fetchedFromCanonicalProduction": true,
+  "generatedDate": "2026-08-22T19:38:39.739Z",
+  "reportingDate": "2026-08-22",
+  "datasetRevision": "20260719190000_jobposting_source_dates",
+  "datasetFingerprint": "dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722",
+  "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+  "transformations": [
+    "validated canonical host and paths",
+    "validated row/stat and dataset/findings fingerprint agreement",
+    "removed the complete publicOpportunities array",
+    "retained aggregate statistics and first-party findings only"
+  ]
+}

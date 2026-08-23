@@ -2,12 +2,14 @@
 
 Redacted, versioned public data supporting the [AI evaluator work pay and coverage report](https://specialistaiwork.com/ai-evaluator-work-report).
 
-- Generated: 2026-07-15T09:17:22.862Z
-- Dataset revision: `20260717030000_ranking_compounding`
-- Inventory fingerprint: `41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8`
+- Generated: 2026-08-22T19:38:39.739Z
+- Dataset revision: `20260719190000_jobposting_source_dates`
+- Dataset fingerprint: `dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722`
+- Inventory fingerprint: `bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6`
 - Release checksum manifest: [checksums.txt](checksums.txt)
 - Methodology: [methodology.md](methodology.md) or [canonical site methodology](https://specialistaiwork.com/methodology)
 - Schema: [schema.md](schema.md)
+- Rights and reuse boundary: [RIGHTS.md](RIGHTS.md)
 - Citation: [CITATION.cff](CITATION.cff) and [citation guidance](https://specialistaiwork.com/cite-specialist-ai-work)
 
 ## Load the data
@@ -17,4 +19,4 @@ import data from "./latest/ai-work-summary.json" with { type: "json" };
 console.log(data.stats.totalPublicReady);
 ```
 
-The repository contains no held opportunities, private source notes, raw source or referral URLs, credentials, applicant data, or browser/session artifacts. No standalone data license is declared; factual data is published for public reference with attribution appreciated.
+The repository contains no held opportunities, private source notes, raw source or referral URLs, credentials, applicant data, or browser/session artifacts. No standalone data license is declared; factual data is published for public reference with attribution appreciated. The row-level `latest/public-opportunities.csv` mirror is not approved for Zenodo, Kaggle, or Hugging Face distribution; aggregate-first external release candidates are kept under `releases/` and remain blocked while their rights status is `review_required`.
