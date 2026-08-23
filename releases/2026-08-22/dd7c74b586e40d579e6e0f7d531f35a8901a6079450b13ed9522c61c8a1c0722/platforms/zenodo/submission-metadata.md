@@ -23,4 +23,4 @@ A source-bounded snapshot of reviewed current remote AI evaluation, AI training,
 
 ## Files
 
-Upload the release root except the platform-specific template directories. Keep manifest.json and checksums.txt.
+Upload the complete 22-file release directory, including the platform metadata worksheets, manifest.json, and checksums.txt. Omitting a checksummed file would make the immutable package incomplete.
