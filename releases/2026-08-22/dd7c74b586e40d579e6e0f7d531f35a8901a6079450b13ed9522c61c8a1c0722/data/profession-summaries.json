@@ -1,0 +1,209 @@
+{
+  "reportingDate": "2026-08-22",
+  "datasetRevision": "20260719190000_jobposting_source_dates",
+  "datasetFingerprint": "dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722",
+  "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+  "denominator": 523,
+  "coverage": [
+    {
+      "slug": "software",
+      "label": "Software engineering",
+      "count": 87
+    },
+    {
+      "slug": "legal",
+      "label": "Legal",
+      "count": 50
+    },
+    {
+      "slug": "medical",
+      "label": "Medical",
+      "count": 33
+    },
+    {
+      "slug": "finance",
+      "label": "Finance",
+      "count": 32
+    },
+    {
+      "slug": "writing",
+      "label": "Writing and editing",
+      "count": 7
+    },
+    {
+      "slug": "language",
+      "label": "Language and bilingual",
+      "count": 176
+    },
+    {
+      "slug": "research",
+      "label": "Research and academia",
+      "count": 69
+    },
+    {
+      "slug": "general",
+      "label": "General professional",
+      "count": 69
+    }
+  ],
+  "payTransparency": [
+    {
+      "key": "software",
+      "label": "Software engineering",
+      "withParseablePay": 37,
+      "total": 87,
+      "percent": 43,
+      "insufficient": false
+    },
+    {
+      "key": "legal",
+      "label": "Legal",
+      "withParseablePay": 42,
+      "total": 50,
+      "percent": 84,
+      "insufficient": false
+    },
+    {
+      "key": "medical",
+      "label": "Medical",
+      "withParseablePay": 23,
+      "total": 33,
+      "percent": 70,
+      "insufficient": false
+    },
+    {
+      "key": "finance",
+      "label": "Finance",
+      "withParseablePay": 24,
+      "total": 32,
+      "percent": 75,
+      "insufficient": false
+    },
+    {
+      "key": "writing",
+      "label": "Writing and editing",
+      "withParseablePay": 5,
+      "total": 7,
+      "percent": null,
+      "insufficient": true
+    },
+    {
+      "key": "language",
+      "label": "Language and bilingual",
+      "withParseablePay": 54,
+      "total": 176,
+      "percent": 31,
+      "insufficient": false
+    },
+    {
+      "key": "research",
+      "label": "Research and academia",
+      "withParseablePay": 44,
+      "total": 69,
+      "percent": 64,
+      "insufficient": false
+    },
+    {
+      "key": "general",
+      "label": "General professional",
+      "withParseablePay": 53,
+      "total": 69,
+      "percent": 77,
+      "insufficient": false
+    }
+  ],
+  "pay": [
+    {
+      "slug": "software",
+      "label": "Software engineering",
+      "pay": {
+        "n": 37,
+        "minHourly": 40,
+        "p25Hourly": 75,
+        "medianHourly": 90,
+        "p75Hourly": 100,
+        "maxHourly": 160
+      }
+    },
+    {
+      "slug": "legal",
+      "label": "Legal",
+      "pay": {
+        "n": 42,
+        "minHourly": 35,
+        "p25Hourly": 79.375,
+        "medianHourly": 113.75,
+        "p75Hourly": 145,
+        "maxHourly": 180
+      }
+    },
+    {
+      "slug": "medical",
+      "label": "Medical",
+      "pay": {
+        "n": 23,
+        "minHourly": 52.5,
+        "p25Hourly": 80,
+        "medianHourly": 90,
+        "p75Hourly": 110,
+        "maxHourly": 180
+      }
+    },
+    {
+      "slug": "finance",
+      "label": "Finance",
+      "pay": {
+        "n": 24,
+        "minHourly": 45,
+        "p25Hourly": 63.75,
+        "medianHourly": 97.5,
+        "p75Hourly": 100,
+        "maxHourly": 182
+      }
+    },
+    {
+      "slug": "writing",
+      "label": "Writing and editing",
+      "pay": {
+        "n": 5,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "language",
+      "label": "Language and bilingual",
+      "pay": {
+        "n": 54,
+        "minHourly": 12.5,
+        "p25Hourly": 27.65625,
+        "medianHourly": 49.3025,
+        "p75Hourly": 67.5,
+        "maxHourly": 182
+      }
+    },
+    {
+      "slug": "research",
+      "label": "Research and academia",
+      "pay": {
+        "n": 44,
+        "minHourly": 45,
+        "p25Hourly": 82.5,
+        "medianHourly": 95,
+        "p75Hourly": 115,
+        "maxHourly": 120
+      }
+    },
+    {
+      "slug": "general",
+      "label": "General professional",
+      "pay": {
+        "n": 53,
+        "minHourly": 2.5,
+        "p25Hourly": 47.5,
+        "medianHourly": 75,
+        "p75Hourly": 100,
+        "maxHourly": 170
+      }
+    }
+  ]
+}

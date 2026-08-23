@@ -1,0 +1,147 @@
+{
+  "reportingDate": "2026-08-22",
+  "datasetRevision": "20260719190000_jobposting_source_dates",
+  "datasetFingerprint": "dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722",
+  "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+  "denominator": 523,
+  "coverage": [
+    {
+      "slug": "mercor",
+      "displayName": "Mercor",
+      "count": 144
+    },
+    {
+      "slug": "handshake",
+      "displayName": "Handshake",
+      "count": 0
+    },
+    {
+      "slug": "micro1",
+      "displayName": "Micro1",
+      "count": 155
+    },
+    {
+      "slug": "turing",
+      "displayName": "Turing",
+      "count": 0
+    },
+    {
+      "slug": "alignerr",
+      "displayName": "Alignerr",
+      "count": 0
+    },
+    {
+      "slug": "sme-careers",
+      "displayName": "SME Careers",
+      "count": 224
+    }
+  ],
+  "payTransparency": [
+    {
+      "key": "mercor",
+      "label": "Mercor",
+      "withParseablePay": 144,
+      "total": 144,
+      "percent": 100,
+      "insufficient": false
+    },
+    {
+      "key": "handshake",
+      "label": "Handshake",
+      "withParseablePay": 0,
+      "total": 0,
+      "percent": null,
+      "insufficient": true
+    },
+    {
+      "key": "micro1",
+      "label": "Micro1",
+      "withParseablePay": 136,
+      "total": 155,
+      "percent": 88,
+      "insufficient": false
+    },
+    {
+      "key": "turing",
+      "label": "Turing",
+      "withParseablePay": 0,
+      "total": 0,
+      "percent": null,
+      "insufficient": true
+    },
+    {
+      "key": "alignerr",
+      "label": "Alignerr",
+      "withParseablePay": 0,
+      "total": 0,
+      "percent": null,
+      "insufficient": true
+    },
+    {
+      "key": "sme-careers",
+      "label": "SME Careers",
+      "withParseablePay": 2,
+      "total": 224,
+      "percent": 1,
+      "insufficient": false
+    }
+  ],
+  "pay": [
+    {
+      "slug": "mercor",
+      "label": "Mercor",
+      "pay": {
+        "n": 144,
+        "minHourly": 12.5,
+        "p25Hourly": 63.75,
+        "medianHourly": 93.5,
+        "p75Hourly": 110,
+        "maxHourly": 180
+      }
+    },
+    {
+      "slug": "handshake",
+      "label": "Handshake",
+      "pay": {
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "micro1",
+      "label": "Micro1",
+      "pay": {
+        "n": 136,
+        "minHourly": 2.5,
+        "p25Hourly": 49.625,
+        "medianHourly": 75,
+        "p75Hourly": 98,
+        "maxHourly": 200
+      }
+    },
+    {
+      "slug": "turing",
+      "label": "Turing",
+      "pay": {
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "alignerr",
+      "label": "Alignerr",
+      "pay": {
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "sme-careers",
+      "label": "SME Careers",
+      "pay": {
+        "n": 2,
+        "insufficient": true
+      }
+    }
+  ]
+}

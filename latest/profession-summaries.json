@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-07-15T09:17:22.862Z",
-  "datasetRevision": "20260717030000_ranking_compounding",
-  "publicInventoryFingerprint": "41547e9175e7f8f38cb472755113c9fdb29f16b90ffb2875cf65f87a53f595c8",
+  "generatedAt": "2026-08-22T19:38:39.739Z",
+  "datasetRevision": "20260719190000_jobposting_source_dates",
+  "publicInventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
   "professions": [
     {
       "slug": "software",
       "label": "Software engineering",
-      "count": 59
+      "count": 87
     },
     {
       "slug": "legal",
       "label": "Legal",
-      "count": 41
+      "count": 50
     },
     {
       "slug": "medical",
       "label": "Medical",
-      "count": 32
+      "count": 33
     },
     {
       "slug": "finance",
       "label": "Finance",
-      "count": 44
+      "count": 32
     },
     {
       "slug": "writing",
       "label": "Writing and editing",
-      "count": 6
+      "count": 7
     },
     {
       "slug": "language",
       "label": "Language and bilingual",
-      "count": 125
+      "count": 176
     },
     {
       "slug": "research",
       "label": "Research and academia",
-      "count": 54
+      "count": 69
     },
     {
       "slug": "general",
       "label": "General professional",
-      "count": 81
+      "count": 69
     }
   ],
   "pay": [
@@ -49,11 +49,11 @@
       "slug": "software",
       "label": "Software engineering",
       "pay": {
-        "n": 54,
-        "minHourly": 30,
-        "p25Hourly": 60.625,
-        "medianHourly": 75,
-        "p75Hourly": 95,
+        "n": 37,
+        "minHourly": 40,
+        "p25Hourly": 75,
+        "medianHourly": 90,
+        "p75Hourly": 100,
         "maxHourly": 160
       }
     },
@@ -61,23 +61,23 @@
       "slug": "legal",
       "label": "Legal",
       "pay": {
-        "n": 41,
+        "n": 42,
         "minHourly": 35,
-        "p25Hourly": 52.5,
-        "medianHourly": 92.5,
-        "p75Hourly": 117.5,
-        "maxHourly": 237.5
+        "p25Hourly": 79.375,
+        "medianHourly": 113.75,
+        "p75Hourly": 145,
+        "maxHourly": 180
       }
     },
     {
       "slug": "medical",
       "label": "Medical",
       "pay": {
-        "n": 30,
+        "n": 23,
         "minHourly": 52.5,
-        "p25Hourly": 84.25,
-        "medianHourly": 100,
-        "p75Hourly": 127.25,
+        "p25Hourly": 80,
+        "medianHourly": 90,
+        "p75Hourly": 110,
         "maxHourly": 180
       }
     },
@@ -85,12 +85,12 @@
       "slug": "finance",
       "label": "Finance",
       "pay": {
-        "n": 40,
-        "minHourly": 37,
-        "p25Hourly": 71.875,
-        "medianHourly": 100,
-        "p75Hourly": 116.25,
-        "maxHourly": 300
+        "n": 24,
+        "minHourly": 45,
+        "p25Hourly": 63.75,
+        "medianHourly": 97.5,
+        "p75Hourly": 100,
+        "maxHourly": 182
       }
     },
     {
@@ -105,11 +105,11 @@
       "slug": "language",
       "label": "Language and bilingual",
       "pay": {
-        "n": 105,
-        "minHourly": 13.315000000000001,
-        "p25Hourly": 21,
-        "medianHourly": 42,
-        "p75Hourly": 50,
+        "n": 54,
+        "minHourly": 12.5,
+        "p25Hourly": 27.65625,
+        "medianHourly": 49.3025,
+        "p75Hourly": 67.5,
         "maxHourly": 182
       }
     },
@@ -117,11 +117,11 @@
       "slug": "research",
       "label": "Research and academia",
       "pay": {
-        "n": 47,
+        "n": 44,
         "minHourly": 45,
-        "p25Hourly": 70,
-        "medianHourly": 85,
-        "p75Hourly": 95,
+        "p25Hourly": 82.5,
+        "medianHourly": 95,
+        "p75Hourly": 115,
         "maxHourly": 120
       }
     },
@@ -129,12 +129,12 @@
       "slug": "general",
       "label": "General professional",
       "pay": {
-        "n": 70,
+        "n": 53,
         "minHourly": 2.5,
-        "p25Hourly": 48.125,
-        "medianHourly": 88,
+        "p25Hourly": 47.5,
+        "medianHourly": 75,
         "p75Hourly": 100,
-        "maxHourly": 185
+        "maxHourly": 170
       }
     }
   ]

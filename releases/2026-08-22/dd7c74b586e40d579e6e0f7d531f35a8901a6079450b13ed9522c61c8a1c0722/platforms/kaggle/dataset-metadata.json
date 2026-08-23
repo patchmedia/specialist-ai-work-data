@@ -1,0 +1,25 @@
+{
+  "title": "Remote AI Evaluation & Training Market Snapshot",
+  "subtitle": "Aggregate reviewed opportunity, pay, coverage, and freshness statistics",
+  "description": "A source-bounded snapshot of reviewed current remote AI evaluation, AI training, data annotation, and expert-review opportunities known to Specialist AI Work. It reports aggregate coverage, visible pay, professional fields, eligibility signals, freshness, and first-party findings. It is not a census of the full labor market and does not include row-level provider listings.\n\nRights: This aggregate research package is published by PatchMedia for public reference, research, citation, and discovery. Users may link to and cite the record.\n\nNo ownership is asserted over underlying third-party facts merely because they appear in aggregated calculations. No license or permission is granted over third-party names, trademarks, logos, provider materials, provider prose, or third-party databases, and no third-party endorsement or affiliation is implied.\n\nPatchMedia-authored documentation, analysis, classifications, visualizations, metadata, selection, and arrangement remain PatchMedia materials unless and until an explicit open license is separately declared. Factual values may be used to the extent permitted by applicable law. Attribution to Specialist AI Work / PatchMedia and the cited version or DOI is requested when the research object is cited or reused.\n\nThe package is provided without warranty of completeness, market representativeness, continued job availability, pay, hiring, or provider accuracy. This rights statement is an operational publication policy, not legal advice.",
+  "id": "patchmedia/ai-evaluation-training-market-snapshot",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "resources": [
+    {
+      "path": "data/ai-work-summary.csv",
+      "description": "Platform and profession coverage counts with denominators."
+    },
+    {
+      "path": "data/findings.csv",
+      "description": "Dated first-party findings with sample sizes."
+    },
+    {
+      "path": "data/ai-work-summary.json",
+      "description": "Full aggregate statistics and release identity."
+    }
+  ]
+}

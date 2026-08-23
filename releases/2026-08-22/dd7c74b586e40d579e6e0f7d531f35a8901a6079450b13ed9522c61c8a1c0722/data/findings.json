@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "reportingDate": "2026-08-22",
+  "datasetRevision": "20260719190000_jobposting_source_dates",
+  "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+  "findings": [
+    {
+      "sampleSize": 523,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-08-22",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260719190000_jobposting_source_dates",
+      "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-08-22T19:38:39.739Z",
+      "id": "public-ready-opportunities",
+      "title": "Current reviewed opportunities",
+      "claim": "523 opportunities were listed after their role details, pay context, and application links were reviewed.",
+      "value": 523,
+      "unit": "opportunities"
+    },
+    {
+      "sampleSize": 523,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-08-22",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260719190000_jobposting_source_dates",
+      "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-08-22T19:38:39.739Z",
+      "id": "indexable-opportunities",
+      "title": "Opportunity pages available in search",
+      "claim": "303 reviewed opportunity pages were eligible to appear in search results.",
+      "value": 303,
+      "unit": "opportunities"
+    },
+    {
+      "sampleSize": 523,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-08-22",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260719190000_jobposting_source_dates",
+      "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-08-22T19:38:39.739Z",
+      "id": "platform-coverage",
+      "title": "Platform coverage",
+      "claim": "3 supported platforms had at least one current reviewed opportunity.",
+      "value": 3,
+      "unit": "platforms"
+    },
+    {
+      "sampleSize": 523,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-08-22",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260719190000_jobposting_source_dates",
+      "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-08-22T19:38:39.739Z",
+      "id": "profession-coverage",
+      "title": "Profession coverage",
+      "claim": "8 tracked profession categories had at least one current reviewed opportunity.",
+      "value": 8,
+      "unit": "profession categories"
+    },
+    {
+      "sampleSize": 523,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-08-22",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260719190000_jobposting_source_dates",
+      "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-08-22T19:38:39.739Z",
+      "id": "hourly-pay-visibility",
+      "title": "Hourly pay shown in listings",
+      "claim": "282 of 523 current reviewed opportunities (54%) stated a numeric hourly pay amount.",
+      "value": 54,
+      "unit": "percent",
+      "numerator": 282,
+      "denominator": 523
+    },
+    {
+      "sampleSize": 523,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-08-22",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260719190000_jobposting_source_dates",
+      "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-08-22T19:38:39.739Z",
+      "id": "location-signal-coverage",
+      "title": "Applicant location details",
+      "claim": "523 of 523 current reviewed opportunities included applicant location details.",
+      "value": 523,
+      "unit": "opportunities",
+      "numerator": 523,
+      "denominator": 523
+    },
+    {
+      "sampleSize": 523,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-08-22",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260719190000_jobposting_source_dates",
+      "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-08-22T19:38:39.739Z",
+      "id": "language-role-coverage",
+      "title": "Language-role coverage",
+      "claim": "18 language-guide matches were present across 2 tracked languages.",
+      "value": 18,
+      "unit": "language-guide matches"
+    },
+    {
+      "sampleSize": 282,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-08-22",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260719190000_jobposting_source_dates",
+      "inventoryFingerprint": "bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-08-22T19:38:39.739Z",
+      "id": "median-firm-hourly-pay",
+      "title": "Median firm hourly pay",
+      "claim": "Among 282 qualifying roles with firm hourly pay, the median was $83.25/hour and the interquartile range was $50.625-$105/hour.",
+      "value": 83.25,
+      "unit": "USD per hour"
+    }
+  ],
+  "etag": "9692ed9e144f98532ab19806fa0eced2f704d3f5b604c3defa84bc704dac70a2"
+}
