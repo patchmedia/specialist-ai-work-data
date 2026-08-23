@@ -11,6 +11,8 @@ Redacted, versioned public data supporting the [AI evaluator work pay and covera
 - Schema: [schema.md](schema.md)
 - Rights and reuse boundary: [RIGHTS.md](RIGHTS.md)
 - Citation: [CITATION.cff](CITATION.cff) and [citation guidance](https://specialistaiwork.com/cite-specialist-ai-work)
+- Archived snapshot DOI: [10.5281/zenodo.22064474](https://doi.org/10.5281/zenodo.22064474) (exact August 22, 2026 version)
+- Version-series concept DOI: [10.5281/zenodo.22064473](https://doi.org/10.5281/zenodo.22064473)
 
 ## Load the data
 
