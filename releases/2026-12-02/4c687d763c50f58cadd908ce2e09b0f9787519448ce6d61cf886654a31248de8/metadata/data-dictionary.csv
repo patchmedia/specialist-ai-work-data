@@ -1,0 +1,6 @@
+"file","field","type","description","origin","rights_confidence"
+"data/ai-work-summary.json","stats","object","Aggregate tracker statistics with explicit denominators","PatchMedia-derived analysis","HIGH"
+"data/findings.json","findings","array","Dated first-party findings with sample sizes and limitations","PatchMedia-derived analysis","HIGH"
+"data/platform-summaries.json","coverage/pay","arrays","Provider-grouped aggregate counts and pay statistics","Mixed third-party facts and PatchMedia calculations","MEDIUM"
+"data/profession-summaries.json","coverage/pay","arrays","PatchMedia taxonomy-grouped aggregate counts and pay statistics","PatchMedia classification and calculations","HIGH"
+"data/charts.json","charts","array","First-party chart specifications derived from aggregate statistics","PatchMedia-authored","HIGH"

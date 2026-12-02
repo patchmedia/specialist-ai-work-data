@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "reportingDate": "2026-12-02",
+  "datasetRevision": "20260831020000_add_acquisition_landing_path",
+  "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+  "findings": [
+    {
+      "sampleSize": 1082,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-12-02",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260831020000_add_acquisition_landing_path",
+      "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers",
+        "Terac",
+        "Babel Audio",
+        "REX / RemoExperts"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-12-02T13:21:27.452Z",
+      "id": "public-ready-opportunities",
+      "title": "Current reviewed opportunities",
+      "claim": "1082 opportunities were listed after their role details, pay context, and application links were reviewed.",
+      "value": 1082,
+      "unit": "opportunities"
+    },
+    {
+      "sampleSize": 1082,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-12-02",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260831020000_add_acquisition_landing_path",
+      "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers",
+        "Terac",
+        "Babel Audio",
+        "REX / RemoExperts"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-12-02T13:21:27.452Z",
+      "id": "indexable-opportunities",
+      "title": "Opportunity pages available in search",
+      "claim": "444 reviewed opportunity pages were eligible to appear in search results.",
+      "value": 444,
+      "unit": "opportunities"
+    },
+    {
+      "sampleSize": 1082,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-12-02",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260831020000_add_acquisition_landing_path",
+      "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers",
+        "Terac",
+        "Babel Audio",
+        "REX / RemoExperts"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-12-02T13:21:27.452Z",
+      "id": "platform-coverage",
+      "title": "Platform coverage",
+      "claim": "6 supported platforms had at least one current reviewed opportunity.",
+      "value": 6,
+      "unit": "platforms"
+    },
+    {
+      "sampleSize": 1082,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-12-02",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260831020000_add_acquisition_landing_path",
+      "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers",
+        "Terac",
+        "Babel Audio",
+        "REX / RemoExperts"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-12-02T13:21:27.452Z",
+      "id": "profession-coverage",
+      "title": "Profession coverage",
+      "claim": "11 tracked profession categories had at least one current reviewed opportunity.",
+      "value": 11,
+      "unit": "profession categories"
+    },
+    {
+      "sampleSize": 1082,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-12-02",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260831020000_add_acquisition_landing_path",
+      "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers",
+        "Terac",
+        "Babel Audio",
+        "REX / RemoExperts"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-12-02T13:21:27.452Z",
+      "id": "hourly-pay-visibility",
+      "title": "Hourly pay shown in listings",
+      "claim": "709 of 1082 current reviewed opportunities (66%) stated a numeric hourly pay amount.",
+      "value": 66,
+      "unit": "percent",
+      "numerator": 709,
+      "denominator": 1082
+    },
+    {
+      "sampleSize": 1082,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-12-02",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260831020000_add_acquisition_landing_path",
+      "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers",
+        "Terac",
+        "Babel Audio",
+        "REX / RemoExperts"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-12-02T13:21:27.452Z",
+      "id": "location-signal-coverage",
+      "title": "Applicant location details",
+      "claim": "1082 of 1082 current reviewed opportunities included applicant location details.",
+      "value": 1082,
+      "unit": "opportunities",
+      "numerator": 1082,
+      "denominator": 1082
+    },
+    {
+      "sampleSize": 1082,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-12-02",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260831020000_add_acquisition_landing_path",
+      "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers",
+        "Terac",
+        "Babel Audio",
+        "REX / RemoExperts"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-12-02T13:21:27.452Z",
+      "id": "language-role-coverage",
+      "title": "Language-role coverage",
+      "claim": "87 language-guide matches were present across 9 tracked languages.",
+      "value": 87,
+      "unit": "language-guide matches"
+    },
+    {
+      "sampleSize": 709,
+      "populationDescription": "Current reviewed opportunities in the Specialist AI Work tracker",
+      "asOf": "2026-12-02",
+      "methodologyUrl": "https://specialistaiwork.com/methodology",
+      "canonicalUrl": "https://specialistaiwork.com/ai-evaluator-work-report",
+      "datasetUrl": "https://specialistaiwork.com/api/datasets/ai-work-summary.json",
+      "datasetRevision": "20260831020000_add_acquisition_landing_path",
+      "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+      "sourceCoverage": [
+        "Mercor",
+        "Micro1",
+        "SME Careers",
+        "Terac",
+        "Babel Audio",
+        "REX / RemoExperts"
+      ],
+      "exclusions": [
+        "held",
+        "needs_review",
+        "unverified",
+        "removed"
+      ],
+      "limitations": [
+        "Single independent tracker, not a market-wide census.",
+        "Listings can change after review."
+      ],
+      "generatedAt": "2026-12-02T13:21:27.452Z",
+      "id": "median-firm-hourly-pay",
+      "title": "Median firm hourly pay",
+      "claim": "Among 709 qualifying roles with firm hourly pay, the median was $75/hour and the interquartile range was $50-$100/hour.",
+      "value": 75,
+      "unit": "USD per hour"
+    }
+  ],
+  "etag": "8db90f4bb846e6cfc405bcd5a9a2983ebf7cd768eeeb0e05bb788b4fdd887e85"
+}

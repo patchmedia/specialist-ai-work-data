@@ -1,0 +1,661 @@
+{
+  "schemaVersion": 1,
+  "datasetRevision": "20260831020000_add_acquisition_landing_path",
+  "datasetFingerprint": "4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8",
+  "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+  "reportingDate": "2026-12-02",
+  "modifiedAt": "2026-12-02T13:21:27.452Z",
+  "denominators": {
+    "publicReady": 1082,
+    "parseablePay": 709
+  },
+  "stats": {
+    "generatedAt": "2026-12-02T13:21:27.452Z",
+    "totalPublicReady": 1082,
+    "byPlatform": [
+      {
+        "slug": "mercor",
+        "displayName": "Mercor",
+        "count": 269
+      },
+      {
+        "slug": "handshake",
+        "displayName": "Handshake",
+        "count": 0
+      },
+      {
+        "slug": "micro1",
+        "displayName": "Micro1",
+        "count": 433
+      },
+      {
+        "slug": "alignerr",
+        "displayName": "Alignerr",
+        "count": 0
+      },
+      {
+        "slug": "sme-careers",
+        "displayName": "SME Careers",
+        "count": 270
+      },
+      {
+        "slug": "terac",
+        "displayName": "Terac",
+        "count": 18
+      },
+      {
+        "slug": "babel-audio",
+        "displayName": "Babel Audio",
+        "count": 53
+      },
+      {
+        "slug": "rex",
+        "displayName": "REX / RemoExperts",
+        "count": 39
+      }
+    ],
+    "byProfession": [
+      {
+        "slug": "software",
+        "label": "Software engineering",
+        "count": 130
+      },
+      {
+        "slug": "legal",
+        "label": "Legal",
+        "count": 79
+      },
+      {
+        "slug": "medical",
+        "label": "Medical",
+        "count": 66
+      },
+      {
+        "slug": "finance",
+        "label": "Finance",
+        "count": 54
+      },
+      {
+        "slug": "writing",
+        "label": "Writing and editing",
+        "count": 44
+      },
+      {
+        "slug": "language",
+        "label": "Language and bilingual",
+        "count": 208
+      },
+      {
+        "slug": "research",
+        "label": "Research and academia",
+        "count": 90
+      },
+      {
+        "slug": "engineering",
+        "label": "Engineering",
+        "count": 37
+      },
+      {
+        "slug": "design",
+        "label": "Design & creative",
+        "count": 18
+      },
+      {
+        "slug": "business",
+        "label": "Business & operations",
+        "count": 20
+      },
+      {
+        "slug": "general",
+        "label": "General professional",
+        "count": 336
+      }
+    ],
+    "byLanguage": [
+      {
+        "language": "Vietnamese",
+        "count": 5
+      },
+      {
+        "language": "Mandarin / Chinese",
+        "count": 10
+      },
+      {
+        "language": "Spanish",
+        "count": 19
+      },
+      {
+        "language": "French",
+        "count": 13
+      },
+      {
+        "language": "German",
+        "count": 15
+      },
+      {
+        "language": "Dutch",
+        "count": 6
+      },
+      {
+        "language": "Japanese",
+        "count": 6
+      },
+      {
+        "language": "Korean",
+        "count": 7
+      },
+      {
+        "language": "Thai",
+        "count": 6
+      }
+    ],
+    "payTransparency": {
+      "withParseablePay": 709,
+      "total": 1082,
+      "percent": 66
+    },
+    "payTransparencyByPlatform": [
+      {
+        "key": "mercor",
+        "label": "Mercor",
+        "withParseablePay": 233,
+        "total": 269,
+        "percent": 87,
+        "insufficient": false
+      },
+      {
+        "key": "handshake",
+        "label": "Handshake",
+        "withParseablePay": 0,
+        "total": 0,
+        "percent": null,
+        "insufficient": true
+      },
+      {
+        "key": "micro1",
+        "label": "Micro1",
+        "withParseablePay": 432,
+        "total": 433,
+        "percent": 100,
+        "insufficient": false
+      },
+      {
+        "key": "alignerr",
+        "label": "Alignerr",
+        "withParseablePay": 0,
+        "total": 0,
+        "percent": null,
+        "insufficient": true
+      },
+      {
+        "key": "sme-careers",
+        "label": "SME Careers",
+        "withParseablePay": 3,
+        "total": 270,
+        "percent": 1,
+        "insufficient": false
+      },
+      {
+        "key": "terac",
+        "label": "Terac",
+        "withParseablePay": 11,
+        "total": 18,
+        "percent": 61,
+        "insufficient": false
+      },
+      {
+        "key": "babel-audio",
+        "label": "Babel Audio",
+        "withParseablePay": 0,
+        "total": 53,
+        "percent": 0,
+        "insufficient": false
+      },
+      {
+        "key": "rex",
+        "label": "REX / RemoExperts",
+        "withParseablePay": 30,
+        "total": 39,
+        "percent": 77,
+        "insufficient": false
+      }
+    ],
+    "payTransparencyByProfession": [
+      {
+        "key": "software",
+        "label": "Software engineering",
+        "withParseablePay": 74,
+        "total": 130,
+        "percent": 57,
+        "insufficient": false
+      },
+      {
+        "key": "legal",
+        "label": "Legal",
+        "withParseablePay": 69,
+        "total": 79,
+        "percent": 87,
+        "insufficient": false
+      },
+      {
+        "key": "medical",
+        "label": "Medical",
+        "withParseablePay": 55,
+        "total": 66,
+        "percent": 83,
+        "insufficient": false
+      },
+      {
+        "key": "finance",
+        "label": "Finance",
+        "withParseablePay": 41,
+        "total": 54,
+        "percent": 76,
+        "insufficient": false
+      },
+      {
+        "key": "writing",
+        "label": "Writing and editing",
+        "withParseablePay": 41,
+        "total": 44,
+        "percent": 93,
+        "insufficient": false
+      },
+      {
+        "key": "language",
+        "label": "Language and bilingual",
+        "withParseablePay": 51,
+        "total": 208,
+        "percent": 25,
+        "insufficient": false
+      },
+      {
+        "key": "research",
+        "label": "Research and academia",
+        "withParseablePay": 61,
+        "total": 90,
+        "percent": 68,
+        "insufficient": false
+      },
+      {
+        "key": "engineering",
+        "label": "Engineering",
+        "withParseablePay": 16,
+        "total": 37,
+        "percent": 43,
+        "insufficient": false
+      },
+      {
+        "key": "design",
+        "label": "Design & creative",
+        "withParseablePay": 10,
+        "total": 18,
+        "percent": 56,
+        "insufficient": false
+      },
+      {
+        "key": "business",
+        "label": "Business & operations",
+        "withParseablePay": 13,
+        "total": 20,
+        "percent": 65,
+        "insufficient": false
+      },
+      {
+        "key": "general",
+        "label": "General professional",
+        "withParseablePay": 278,
+        "total": 336,
+        "percent": 83,
+        "insufficient": false
+      }
+    ],
+    "payOverall": {
+      "n": 709,
+      "minHourly": 2,
+      "p25Hourly": 50,
+      "medianHourly": 75,
+      "p75Hourly": 100,
+      "maxHourly": 380
+    },
+    "payByPlatform": [
+      {
+        "slug": "mercor",
+        "label": "Mercor",
+        "pay": {
+          "n": 233,
+          "minHourly": 15,
+          "p25Hourly": 55,
+          "medianHourly": 80,
+          "p75Hourly": 100,
+          "maxHourly": 380
+        }
+      },
+      {
+        "slug": "handshake",
+        "label": "Handshake",
+        "pay": {
+          "n": 0,
+          "insufficient": true
+        }
+      },
+      {
+        "slug": "micro1",
+        "label": "Micro1",
+        "pay": {
+          "n": 432,
+          "minHourly": 6,
+          "p25Hourly": 45,
+          "medianHourly": 72.5,
+          "p75Hourly": 100,
+          "maxHourly": 300
+        }
+      },
+      {
+        "slug": "alignerr",
+        "label": "Alignerr",
+        "pay": {
+          "n": 0,
+          "insufficient": true
+        }
+      },
+      {
+        "slug": "sme-careers",
+        "label": "SME Careers",
+        "pay": {
+          "n": 3,
+          "insufficient": true
+        }
+      },
+      {
+        "slug": "terac",
+        "label": "Terac",
+        "pay": {
+          "n": 11,
+          "minHourly": 2,
+          "p25Hourly": 30,
+          "medianHourly": 85,
+          "p75Hourly": 104.5,
+          "maxHourly": 150
+        }
+      },
+      {
+        "slug": "babel-audio",
+        "label": "Babel Audio",
+        "pay": {
+          "n": 0,
+          "insufficient": true
+        }
+      },
+      {
+        "slug": "rex",
+        "label": "REX / RemoExperts",
+        "pay": {
+          "n": 30,
+          "minHourly": 15,
+          "p25Hourly": 71.25,
+          "medianHourly": 92.5,
+          "p75Hourly": 100,
+          "maxHourly": 120
+        }
+      }
+    ],
+    "payByProfession": [
+      {
+        "slug": "software",
+        "label": "Software engineering",
+        "pay": {
+          "n": 74,
+          "minHourly": 17.5,
+          "p25Hourly": 65,
+          "medianHourly": 77.5,
+          "p75Hourly": 90,
+          "maxHourly": 150
+        }
+      },
+      {
+        "slug": "legal",
+        "label": "Legal",
+        "pay": {
+          "n": 69,
+          "minHourly": 32.5,
+          "p25Hourly": 90,
+          "medianHourly": 105,
+          "p75Hourly": 125,
+          "maxHourly": 270
+        }
+      },
+      {
+        "slug": "medical",
+        "label": "Medical",
+        "pay": {
+          "n": 55,
+          "minHourly": 26,
+          "p25Hourly": 60,
+          "medianHourly": 102.5,
+          "p75Hourly": 150,
+          "maxHourly": 350
+        }
+      },
+      {
+        "slug": "finance",
+        "label": "Finance",
+        "pay": {
+          "n": 41,
+          "minHourly": 40,
+          "p25Hourly": 70,
+          "medianHourly": 85,
+          "p75Hourly": 90,
+          "maxHourly": 237.5
+        }
+      },
+      {
+        "slug": "writing",
+        "label": "Writing and editing",
+        "pay": {
+          "n": 41,
+          "minHourly": 9,
+          "p25Hourly": 33,
+          "medianHourly": 45,
+          "p75Hourly": 60,
+          "maxHourly": 130
+        }
+      },
+      {
+        "slug": "language",
+        "label": "Language and bilingual",
+        "pay": {
+          "n": 51,
+          "minHourly": 12.5,
+          "p25Hourly": 30.5,
+          "medianHourly": 42,
+          "p75Hourly": 50,
+          "maxHourly": 100
+        }
+      },
+      {
+        "slug": "research",
+        "label": "Research and academia",
+        "pay": {
+          "n": 61,
+          "minHourly": 32,
+          "p25Hourly": 70,
+          "medianHourly": 90,
+          "p75Hourly": 110,
+          "maxHourly": 300
+        }
+      },
+      {
+        "slug": "engineering",
+        "label": "Engineering",
+        "pay": {
+          "n": 16,
+          "minHourly": 50,
+          "p25Hourly": 52.5,
+          "medianHourly": 75,
+          "p75Hourly": 90.625,
+          "maxHourly": 110
+        }
+      },
+      {
+        "slug": "design",
+        "label": "Design & creative",
+        "pay": {
+          "n": 10,
+          "minHourly": 15,
+          "p25Hourly": 35,
+          "medianHourly": 35,
+          "p75Hourly": 35,
+          "maxHourly": 95
+        }
+      },
+      {
+        "slug": "business",
+        "label": "Business & operations",
+        "pay": {
+          "n": 13,
+          "minHourly": 55,
+          "p25Hourly": 67.5,
+          "medianHourly": 80,
+          "p75Hourly": 90,
+          "maxHourly": 125
+        }
+      },
+      {
+        "slug": "general",
+        "label": "General professional",
+        "pay": {
+          "n": 278,
+          "minHourly": 2,
+          "p25Hourly": 46.625,
+          "medianHourly": 72.5,
+          "p75Hourly": 92.5,
+          "maxHourly": 380
+        }
+      }
+    ],
+    "payClassifications": [
+      {
+        "key": "firm_hourly",
+        "label": "Firm hourly pay",
+        "count": 709,
+        "percent": 66
+      },
+      {
+        "key": "qualified_or_variable",
+        "label": "Variable/qualified pay",
+        "count": 7,
+        "percent": 1
+      },
+      {
+        "key": "advertised_ceiling",
+        "label": "Advertised ceiling",
+        "count": 287,
+        "percent": 27
+      },
+      {
+        "key": "non_hourly_salary_or_full_time",
+        "label": "Salary/full-time style pay",
+        "count": 3,
+        "percent": 0
+      },
+      {
+        "key": "fixed_or_project",
+        "label": "Fixed/project pay",
+        "count": 22,
+        "percent": 2
+      },
+      {
+        "key": "pay_not_shown",
+        "label": "Pay not shown",
+        "count": 0,
+        "percent": 0
+      },
+      {
+        "key": "referral_bonus_or_reward_only",
+        "label": "Referral reward only",
+        "count": 0,
+        "percent": 0
+      },
+      {
+        "key": "suspicious_or_needs_review",
+        "label": "Needs pay review",
+        "count": 2,
+        "percent": 0
+      },
+      {
+        "key": "unparseable",
+        "label": "Needs pay review",
+        "count": 52,
+        "percent": 5
+      }
+    ],
+    "advertisedCeilings": {
+      "count": 266,
+      "minCeiling": 2.5,
+      "medianCeiling": 50,
+      "maxCeiling": 150
+    },
+    "eligibility": {
+      "remoteCount": 1080,
+      "usOrWorkAuthCautionCount": 166,
+      "locationShownCount": 1082,
+      "structuredEligibilityCount": 1082,
+      "total": 1082
+    },
+    "freshness": {
+      "latestCheckedAt": "2026-12-02T13:15:53.163Z",
+      "distribution": {
+        "fresh": 296,
+        "needs_recheck": 254,
+        "possibly_stale": 532
+      }
+    },
+    "listingAge": {
+      "distribution": {
+        "0_7_days": 55,
+        "8_30_days": 250,
+        "31_90_days": 444,
+        "over_90_days": 333
+      },
+      "medianDays": 66
+    },
+    "opportunityLifespan": {
+      "completeSamples": 0,
+      "medianDays": null,
+      "insufficient": true
+    },
+    "inventoryChanges": {
+      "windowDays": 30,
+      "historyAvailable": false,
+      "newCount": 0,
+      "changedCount": 0,
+      "removedCount": 0
+    },
+    "previousPeriod": {
+      "available": false,
+      "currentCount": 1082,
+      "previousCount": null,
+      "change": null
+    },
+    "methodology": [
+      "Source is a single independent tracker (Specialist AI Work), not a market-wide wage survey.",
+      "Pay wording comes from provider pages and is interpreted conservatively; vague, non-hourly, referral-reward, and suspicious amounts do not count as firm hourly pay.",
+      "Firm hourly rates, variable or qualified pay, advertised ceilings, salary/full-time pay, and unknown pay are classified separately.",
+      "Some platforms advertise pay as a ceiling (\"up to $X/hour\"); these are reported separately as advertised ceilings, not mixed into firm hourly rates.",
+      "Statistics include only reviewed listings that are currently published.",
+      "Pay results based on fewer than 10 qualifying roles are shown as insufficient rather than a number.",
+      "Listings can change after they were last checked."
+    ]
+  },
+  "canonicalReport": "https://specialistaiwork.com/ai-evaluator-work-report",
+  "methodology": "https://specialistaiwork.com/methodology",
+  "limitations": [
+    "One independent tracker, not the complete AI labor market.",
+    "Provider listings can change after review.",
+    "Advertised ceilings are not typical earnings.",
+    "Small pay samples are suppressed by the canonical methodology.",
+    "Row-level provider-derived records and provider expression are excluded."
+  ],
+  "rights": "This aggregate research package is published by PatchMedia for public reference, research, citation, and discovery. Users may link to and cite the record.\n\nNo ownership is asserted over underlying third-party facts merely because they appear in aggregated calculations. No license or permission is granted over third-party names, trademarks, logos, provider materials, provider prose, or third-party databases, and no third-party endorsement or affiliation is implied.\n\nPatchMedia-authored documentation, analysis, classifications, visualizations, metadata, selection, and arrangement remain PatchMedia materials unless and until an explicit open license is separately declared. Factual values may be used to the extent permitted by applicable law. Attribution to Specialist AI Work / PatchMedia and the cited version or DOI is requested when the research object is cited or reused.\n\nThe package is provided without warranty of completeness, market representativeness, continued job availability, pay, hiring, or provider accuracy. This rights statement is an operational publication policy, not legal advice."
+}
