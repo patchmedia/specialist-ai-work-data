@@ -6,11 +6,13 @@ Versioned public data supporting the [AI evaluator work pay and coverage report]
 
 The latest immutable research release covers reviewed remote AI evaluation, AI training, data annotation, and expert-review opportunities. It contains aggregate coverage, advertised pay, eligibility and source freshness indicators, and first-party findings.
 
+**December erratum.** The [versioned correction](https://github.com/patchmedia/specialist-ai-work-data/blob/d3db9ca16a1dc58dc49afc88ba17d59df8201121/corrections/2026-12-02/2026-12-02.4c687d763c50-erratum.1/README.md) corrects some advertised pay and applicant eligibility classifications. After correction, 687 of 1,082 listings stated firm hourly pay, and Mercor and Micro1 supplied 665 of those 687 listings (96.8%).
+
 - Version: `2026-12-02.4c687d763c50`
 - [Browse the pinned GitHub release](https://github.com/patchmedia/specialist-ai-work-data/tree/f73f2039cfad649bf61e2f1bc950b36f1de74e52/releases/2026-12-02/4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8) or [download the aggregate ZIP from the pinned Hugging Face revision](https://huggingface.co/datasets/patchmedia-org/remote-ai-evaluation-training-market-snapshot/resolve/55238a7a75ca56a7ddaa106178c3c73f033b5753/specialist-ai-work-market-snapshot-2026-12-02.zip).
 - [Manifest](https://github.com/patchmedia/specialist-ai-work-data/blob/f73f2039cfad649bf61e2f1bc950b36f1de74e52/releases/2026-12-02/4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8/manifest.json), [SHA-256 checksums](https://github.com/patchmedia/specialist-ai-work-data/blob/f73f2039cfad649bf61e2f1bc950b36f1de74e52/releases/2026-12-02/4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8/checksums.txt), and [PatchMedia Aggregate Research Snapshot Terms — Version 1](https://github.com/patchmedia/specialist-ai-work-data/blob/f73f2039cfad649bf61e2f1bc950b36f1de74e52/releases/2026-12-02/4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8/RIGHTS.md)
 
-Cite the December snapshot by its version and pinned archive link. See [citation guidance](https://specialistaiwork.com/cite-specialist-ai-work).
+Cite the December snapshot by its version and pinned archive link. Include the erratum when citing corrected advertised pay or applicant eligibility measures. See [citation guidance](https://specialistaiwork.com/cite-specialist-ai-work).
 
 ## August 22, 2026 aggregate research snapshot
 
