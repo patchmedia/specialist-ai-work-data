@@ -1,20 +1,38 @@
 # Specialist AI Work public data
 
-Redacted, versioned public data supporting the [AI evaluator work pay and coverage report](https://specialistaiwork.com/ai-evaluator-work-report).
+Versioned public data supporting the [AI evaluator work pay and coverage report](https://specialistaiwork.com/ai-evaluator-work-report). Visit the [data hub](https://specialistaiwork.com/data) for current tracker data.
+
+## December 2, 2026 aggregate research snapshot
+
+The latest immutable research release covers reviewed remote AI evaluation, AI training, data annotation, and expert-review opportunities. It contains aggregate coverage, advertised pay, eligibility and source freshness indicators, and first-party findings.
+
+- Version: `2026-12-02.4c687d763c50`
+- [Browse the pinned GitHub release](https://github.com/patchmedia/specialist-ai-work-data/tree/f73f2039cfad649bf61e2f1bc950b36f1de74e52/releases/2026-12-02/4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8) or [download the aggregate ZIP from the pinned Hugging Face revision](https://huggingface.co/datasets/patchmedia-org/remote-ai-evaluation-training-market-snapshot/resolve/55238a7a75ca56a7ddaa106178c3c73f033b5753/specialist-ai-work-market-snapshot-2026-12-02.zip).
+- [Manifest](https://github.com/patchmedia/specialist-ai-work-data/blob/f73f2039cfad649bf61e2f1bc950b36f1de74e52/releases/2026-12-02/4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8/manifest.json), [SHA-256 checksums](https://github.com/patchmedia/specialist-ai-work-data/blob/f73f2039cfad649bf61e2f1bc950b36f1de74e52/releases/2026-12-02/4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8/checksums.txt), and [PatchMedia Aggregate Research Snapshot Terms — Version 1](https://github.com/patchmedia/specialist-ai-work-data/blob/f73f2039cfad649bf61e2f1bc950b36f1de74e52/releases/2026-12-02/4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8/RIGHTS.md)
+
+Cite the December snapshot by its version and pinned archive link. See [citation guidance](https://specialistaiwork.com/cite-specialist-ai-work).
+
+## August 22, 2026 aggregate research snapshot
+
+- [Browse the August archive](https://github.com/patchmedia/specialist-ai-work-data/tree/0917eecc678ee67e51d39556ce63173cbaf294dc/releases/2026-08-22/dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722).
+- August version DOI: [10.5281/zenodo.22064474](https://doi.org/10.5281/zenodo.22064474)
+- Zenodo version-series concept DOI: [10.5281/zenodo.22064473](https://doi.org/10.5281/zenodo.22064473)
+
+## Redacted public mirror
+
+The [`latest/` directory](latest/) is the rolling mirror. It currently points to the August 22, 2026 data and includes the [aggregate JSON](latest/ai-work-summary.json) and [redacted row-level CSV](latest/public-opportunities.csv).
 
 - Generated: 2026-08-22T19:38:39.739Z
 - Dataset revision: `20260719190000_jobposting_source_dates`
 - Dataset fingerprint: `dd7c74b586e40d579e6e0f7d531f35a8901a6079450b13ed9522c61c8a1c0722`
 - Inventory fingerprint: `bb4434f43123a99a3560857de4b6cc37925234a5f2333448f4235a369ea319f6`
-- Release checksum manifest: [checksums.txt](checksums.txt)
+- Mirror checksum manifest: [checksums.txt](checksums.txt)
 - Methodology: [methodology.md](methodology.md) or [canonical site methodology](https://specialistaiwork.com/methodology)
 - Schema: [schema.md](schema.md)
 - Rights and reuse boundary: [RIGHTS.md](RIGHTS.md)
 - Citation: [CITATION.cff](CITATION.cff) and [citation guidance](https://specialistaiwork.com/cite-specialist-ai-work)
-- Archived snapshot DOI: [10.5281/zenodo.22064474](https://doi.org/10.5281/zenodo.22064474) (exact August 22, 2026 version)
-- Version-series concept DOI: [10.5281/zenodo.22064473](https://doi.org/10.5281/zenodo.22064473)
 
-## Load the data
+### Load the mirror data
 
 ```js
 import data from "./latest/ai-work-summary.json" with { type: "json" };
