@@ -1,0 +1,1160 @@
+{
+  "schemaVersion": 1,
+  "erratumVersion": "2026-12-02.4c687d763c50-erratum.1",
+  "correctsVersion": "2026-12-02.4c687d763c50",
+  "sourceDatasetFingerprint": "4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8",
+  "sourcePublicInventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+  "sourceAggregateSha256": "3853cd547b21f45fd3830753a5a4681afdf035b586ecefee992ce51ecea03fa9",
+  "snapshotDate": "2026-12-02",
+  "sourceRevisionAt": "2026-12-02T13:21:27.452Z",
+  "measurements": [
+    {
+      "dimension": "inventory",
+      "key": "reviewed_listings",
+      "asPublished": 1082,
+      "corrected": 1082,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "all_firm_hourly",
+      "key": "qualifying_listings",
+      "asPublished": 709,
+      "corrected": 687,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "all_firm_hourly",
+      "key": "minHourly",
+      "asPublished": 2,
+      "corrected": 2,
+      "denominatorAsPublished": 709,
+      "denominatorCorrected": 687,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "all_firm_hourly",
+      "key": "p25Hourly",
+      "asPublished": 50,
+      "corrected": 50,
+      "denominatorAsPublished": 709,
+      "denominatorCorrected": 687,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "all_firm_hourly",
+      "key": "medianHourly",
+      "asPublished": 75,
+      "corrected": 75,
+      "denominatorAsPublished": 709,
+      "denominatorCorrected": 687,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "all_firm_hourly",
+      "key": "p75Hourly",
+      "asPublished": 100,
+      "corrected": 100,
+      "denominatorAsPublished": 709,
+      "denominatorCorrected": 687,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "all_firm_hourly",
+      "key": "maxHourly",
+      "asPublished": 380,
+      "corrected": 380,
+      "denominatorAsPublished": 709,
+      "denominatorCorrected": 687,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_firm_hourly",
+      "key": "mercor",
+      "asPublished": 233,
+      "corrected": 233,
+      "denominatorAsPublished": 269,
+      "denominatorCorrected": 269,
+      "unit": "listings"
+    },
+    {
+      "dimension": "platform_range_mercor",
+      "key": "minHourly",
+      "asPublished": 15,
+      "corrected": 15,
+      "denominatorAsPublished": 233,
+      "denominatorCorrected": 233,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_mercor",
+      "key": "p25Hourly",
+      "asPublished": 55,
+      "corrected": 55,
+      "denominatorAsPublished": 233,
+      "denominatorCorrected": 233,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_mercor",
+      "key": "medianHourly",
+      "asPublished": 80,
+      "corrected": 80,
+      "denominatorAsPublished": 233,
+      "denominatorCorrected": 233,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_mercor",
+      "key": "p75Hourly",
+      "asPublished": 100,
+      "corrected": 100,
+      "denominatorAsPublished": 233,
+      "denominatorCorrected": 233,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_mercor",
+      "key": "maxHourly",
+      "asPublished": 380,
+      "corrected": 380,
+      "denominatorAsPublished": 233,
+      "denominatorCorrected": 233,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_firm_hourly",
+      "key": "micro1",
+      "asPublished": 432,
+      "corrected": 432,
+      "denominatorAsPublished": 433,
+      "denominatorCorrected": 433,
+      "unit": "listings"
+    },
+    {
+      "dimension": "platform_range_micro1",
+      "key": "minHourly",
+      "asPublished": 6,
+      "corrected": 6,
+      "denominatorAsPublished": 432,
+      "denominatorCorrected": 432,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_micro1",
+      "key": "p25Hourly",
+      "asPublished": 45,
+      "corrected": 45,
+      "denominatorAsPublished": 432,
+      "denominatorCorrected": 432,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_micro1",
+      "key": "medianHourly",
+      "asPublished": 72.5,
+      "corrected": 72.5,
+      "denominatorAsPublished": 432,
+      "denominatorCorrected": 432,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_micro1",
+      "key": "p75Hourly",
+      "asPublished": 100,
+      "corrected": 100,
+      "denominatorAsPublished": 432,
+      "denominatorCorrected": 432,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_micro1",
+      "key": "maxHourly",
+      "asPublished": 300,
+      "corrected": 300,
+      "denominatorAsPublished": 432,
+      "denominatorCorrected": 432,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_firm_hourly",
+      "key": "sme-careers",
+      "asPublished": 3,
+      "corrected": 3,
+      "denominatorAsPublished": 270,
+      "denominatorCorrected": 270,
+      "unit": "listings"
+    },
+    {
+      "dimension": "platform_firm_hourly",
+      "key": "terac",
+      "asPublished": 11,
+      "corrected": 11,
+      "denominatorAsPublished": 18,
+      "denominatorCorrected": 18,
+      "unit": "listings"
+    },
+    {
+      "dimension": "platform_range_terac",
+      "key": "minHourly",
+      "asPublished": 2,
+      "corrected": 2,
+      "denominatorAsPublished": 11,
+      "denominatorCorrected": 11,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_terac",
+      "key": "p25Hourly",
+      "asPublished": 30,
+      "corrected": 30,
+      "denominatorAsPublished": 11,
+      "denominatorCorrected": 11,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_terac",
+      "key": "medianHourly",
+      "asPublished": 85,
+      "corrected": 85,
+      "denominatorAsPublished": 11,
+      "denominatorCorrected": 11,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_terac",
+      "key": "p75Hourly",
+      "asPublished": 104.5,
+      "corrected": 104.5,
+      "denominatorAsPublished": 11,
+      "denominatorCorrected": 11,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_terac",
+      "key": "maxHourly",
+      "asPublished": 150,
+      "corrected": 150,
+      "denominatorAsPublished": 11,
+      "denominatorCorrected": 11,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_firm_hourly",
+      "key": "babel-audio",
+      "asPublished": 0,
+      "corrected": 0,
+      "denominatorAsPublished": 53,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "platform_firm_hourly",
+      "key": "rex",
+      "asPublished": 30,
+      "corrected": 8,
+      "denominatorAsPublished": 39,
+      "denominatorCorrected": 39,
+      "unit": "listings"
+    },
+    {
+      "dimension": "platform_range_rex",
+      "key": "minHourly",
+      "asPublished": 15,
+      "corrected": null,
+      "denominatorAsPublished": 30,
+      "denominatorCorrected": 8,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_rex",
+      "key": "p25Hourly",
+      "asPublished": 71.25,
+      "corrected": null,
+      "denominatorAsPublished": 30,
+      "denominatorCorrected": 8,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_rex",
+      "key": "medianHourly",
+      "asPublished": 92.5,
+      "corrected": null,
+      "denominatorAsPublished": 30,
+      "denominatorCorrected": 8,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_rex",
+      "key": "p75Hourly",
+      "asPublished": 100,
+      "corrected": null,
+      "denominatorAsPublished": 30,
+      "denominatorCorrected": 8,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "platform_range_rex",
+      "key": "maxHourly",
+      "asPublished": 120,
+      "corrected": null,
+      "denominatorAsPublished": 30,
+      "denominatorCorrected": 8,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "provider_concentration",
+      "key": "mercor_micro1_of_all_firm",
+      "asPublished": 665,
+      "corrected": 665,
+      "denominatorAsPublished": 709,
+      "denominatorCorrected": 687,
+      "unit": "listings"
+    },
+    {
+      "dimension": "provider_concentration",
+      "key": "mercor_micro1_of_inventory",
+      "asPublished": 702,
+      "corrected": 702,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "provider_concentration",
+      "key": "mercor_micro1_disclosure",
+      "asPublished": 665,
+      "corrected": 665,
+      "denominatorAsPublished": 702,
+      "denominatorCorrected": 702,
+      "unit": "listings"
+    },
+    {
+      "dimension": "provider_concentration",
+      "key": "other_provider_disclosure",
+      "asPublished": 44,
+      "corrected": 22,
+      "denominatorAsPublished": 380,
+      "denominatorCorrected": 380,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "software",
+      "asPublished": 74,
+      "corrected": 67,
+      "denominatorAsPublished": 130,
+      "denominatorCorrected": 130,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_software",
+      "key": "minHourly",
+      "asPublished": 17.5,
+      "corrected": 17.5,
+      "denominatorAsPublished": 74,
+      "denominatorCorrected": 67,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_software",
+      "key": "p25Hourly",
+      "asPublished": 65,
+      "corrected": 65,
+      "denominatorAsPublished": 74,
+      "denominatorCorrected": 67,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_software",
+      "key": "medianHourly",
+      "asPublished": 77.5,
+      "corrected": 75,
+      "denominatorAsPublished": 74,
+      "denominatorCorrected": 67,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_software",
+      "key": "p75Hourly",
+      "asPublished": 90,
+      "corrected": 90,
+      "denominatorAsPublished": 74,
+      "denominatorCorrected": 67,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_software",
+      "key": "maxHourly",
+      "asPublished": 150,
+      "corrected": 150,
+      "denominatorAsPublished": 74,
+      "denominatorCorrected": 67,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "legal",
+      "asPublished": 69,
+      "corrected": 69,
+      "denominatorAsPublished": 79,
+      "denominatorCorrected": 79,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_legal",
+      "key": "minHourly",
+      "asPublished": 32.5,
+      "corrected": 32.5,
+      "denominatorAsPublished": 69,
+      "denominatorCorrected": 69,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_legal",
+      "key": "p25Hourly",
+      "asPublished": 90,
+      "corrected": 90,
+      "denominatorAsPublished": 69,
+      "denominatorCorrected": 69,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_legal",
+      "key": "medianHourly",
+      "asPublished": 105,
+      "corrected": 105,
+      "denominatorAsPublished": 69,
+      "denominatorCorrected": 69,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_legal",
+      "key": "p75Hourly",
+      "asPublished": 125,
+      "corrected": 125,
+      "denominatorAsPublished": 69,
+      "denominatorCorrected": 69,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_legal",
+      "key": "maxHourly",
+      "asPublished": 270,
+      "corrected": 270,
+      "denominatorAsPublished": 69,
+      "denominatorCorrected": 69,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "medical",
+      "asPublished": 55,
+      "corrected": 54,
+      "denominatorAsPublished": 66,
+      "denominatorCorrected": 66,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_medical",
+      "key": "minHourly",
+      "asPublished": 26,
+      "corrected": 26,
+      "denominatorAsPublished": 55,
+      "denominatorCorrected": 54,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_medical",
+      "key": "p25Hourly",
+      "asPublished": 60,
+      "corrected": 61.25,
+      "denominatorAsPublished": 55,
+      "denominatorCorrected": 54,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_medical",
+      "key": "medianHourly",
+      "asPublished": 102.5,
+      "corrected": 105,
+      "denominatorAsPublished": 55,
+      "denominatorCorrected": 54,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_medical",
+      "key": "p75Hourly",
+      "asPublished": 150,
+      "corrected": 150,
+      "denominatorAsPublished": 55,
+      "denominatorCorrected": 54,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_medical",
+      "key": "maxHourly",
+      "asPublished": 350,
+      "corrected": 350,
+      "denominatorAsPublished": 55,
+      "denominatorCorrected": 54,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "finance",
+      "asPublished": 41,
+      "corrected": 41,
+      "denominatorAsPublished": 54,
+      "denominatorCorrected": 54,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_finance",
+      "key": "minHourly",
+      "asPublished": 40,
+      "corrected": 40,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_finance",
+      "key": "p25Hourly",
+      "asPublished": 70,
+      "corrected": 70,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_finance",
+      "key": "medianHourly",
+      "asPublished": 85,
+      "corrected": 85,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_finance",
+      "key": "p75Hourly",
+      "asPublished": 90,
+      "corrected": 90,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_finance",
+      "key": "maxHourly",
+      "asPublished": 237.5,
+      "corrected": 237.5,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "writing",
+      "asPublished": 41,
+      "corrected": 41,
+      "denominatorAsPublished": 44,
+      "denominatorCorrected": 44,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_writing",
+      "key": "minHourly",
+      "asPublished": 9,
+      "corrected": 9,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_writing",
+      "key": "p25Hourly",
+      "asPublished": 33,
+      "corrected": 33,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_writing",
+      "key": "medianHourly",
+      "asPublished": 45,
+      "corrected": 45,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_writing",
+      "key": "p75Hourly",
+      "asPublished": 60,
+      "corrected": 60,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_writing",
+      "key": "maxHourly",
+      "asPublished": 130,
+      "corrected": 130,
+      "denominatorAsPublished": 41,
+      "denominatorCorrected": 41,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "language",
+      "asPublished": 51,
+      "corrected": 51,
+      "denominatorAsPublished": 208,
+      "denominatorCorrected": 208,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_language",
+      "key": "minHourly",
+      "asPublished": 12.5,
+      "corrected": 12.5,
+      "denominatorAsPublished": 51,
+      "denominatorCorrected": 51,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_language",
+      "key": "p25Hourly",
+      "asPublished": 30.5,
+      "corrected": 30.5,
+      "denominatorAsPublished": 51,
+      "denominatorCorrected": 51,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_language",
+      "key": "medianHourly",
+      "asPublished": 42,
+      "corrected": 42,
+      "denominatorAsPublished": 51,
+      "denominatorCorrected": 51,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_language",
+      "key": "p75Hourly",
+      "asPublished": 50,
+      "corrected": 50,
+      "denominatorAsPublished": 51,
+      "denominatorCorrected": 51,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_language",
+      "key": "maxHourly",
+      "asPublished": 100,
+      "corrected": 100,
+      "denominatorAsPublished": 51,
+      "denominatorCorrected": 51,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "research",
+      "asPublished": 61,
+      "corrected": 61,
+      "denominatorAsPublished": 90,
+      "denominatorCorrected": 90,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_research",
+      "key": "minHourly",
+      "asPublished": 32,
+      "corrected": 32,
+      "denominatorAsPublished": 61,
+      "denominatorCorrected": 61,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_research",
+      "key": "p25Hourly",
+      "asPublished": 70,
+      "corrected": 70,
+      "denominatorAsPublished": 61,
+      "denominatorCorrected": 61,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_research",
+      "key": "medianHourly",
+      "asPublished": 90,
+      "corrected": 90,
+      "denominatorAsPublished": 61,
+      "denominatorCorrected": 61,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_research",
+      "key": "p75Hourly",
+      "asPublished": 110,
+      "corrected": 110,
+      "denominatorAsPublished": 61,
+      "denominatorCorrected": 61,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_research",
+      "key": "maxHourly",
+      "asPublished": 300,
+      "corrected": 300,
+      "denominatorAsPublished": 61,
+      "denominatorCorrected": 61,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "engineering",
+      "asPublished": 16,
+      "corrected": 16,
+      "denominatorAsPublished": 37,
+      "denominatorCorrected": 37,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_engineering",
+      "key": "minHourly",
+      "asPublished": 50,
+      "corrected": 50,
+      "denominatorAsPublished": 16,
+      "denominatorCorrected": 16,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_engineering",
+      "key": "p25Hourly",
+      "asPublished": 52.5,
+      "corrected": 52.5,
+      "denominatorAsPublished": 16,
+      "denominatorCorrected": 16,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_engineering",
+      "key": "medianHourly",
+      "asPublished": 75,
+      "corrected": 75,
+      "denominatorAsPublished": 16,
+      "denominatorCorrected": 16,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_engineering",
+      "key": "p75Hourly",
+      "asPublished": 90.625,
+      "corrected": 90.625,
+      "denominatorAsPublished": 16,
+      "denominatorCorrected": 16,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_engineering",
+      "key": "maxHourly",
+      "asPublished": 110,
+      "corrected": 110,
+      "denominatorAsPublished": 16,
+      "denominatorCorrected": 16,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "design",
+      "asPublished": 10,
+      "corrected": 10,
+      "denominatorAsPublished": 18,
+      "denominatorCorrected": 18,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_design",
+      "key": "minHourly",
+      "asPublished": 15,
+      "corrected": 15,
+      "denominatorAsPublished": 10,
+      "denominatorCorrected": 10,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_design",
+      "key": "p25Hourly",
+      "asPublished": 35,
+      "corrected": 35,
+      "denominatorAsPublished": 10,
+      "denominatorCorrected": 10,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_design",
+      "key": "medianHourly",
+      "asPublished": 35,
+      "corrected": 35,
+      "denominatorAsPublished": 10,
+      "denominatorCorrected": 10,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_design",
+      "key": "p75Hourly",
+      "asPublished": 35,
+      "corrected": 35,
+      "denominatorAsPublished": 10,
+      "denominatorCorrected": 10,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_design",
+      "key": "maxHourly",
+      "asPublished": 95,
+      "corrected": 95,
+      "denominatorAsPublished": 10,
+      "denominatorCorrected": 10,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "business",
+      "asPublished": 13,
+      "corrected": 13,
+      "denominatorAsPublished": 20,
+      "denominatorCorrected": 20,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_business",
+      "key": "minHourly",
+      "asPublished": 55,
+      "corrected": 55,
+      "denominatorAsPublished": 13,
+      "denominatorCorrected": 13,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_business",
+      "key": "p25Hourly",
+      "asPublished": 67.5,
+      "corrected": 67.5,
+      "denominatorAsPublished": 13,
+      "denominatorCorrected": 13,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_business",
+      "key": "medianHourly",
+      "asPublished": 80,
+      "corrected": 80,
+      "denominatorAsPublished": 13,
+      "denominatorCorrected": 13,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_business",
+      "key": "p75Hourly",
+      "asPublished": 90,
+      "corrected": 90,
+      "denominatorAsPublished": 13,
+      "denominatorCorrected": 13,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_business",
+      "key": "maxHourly",
+      "asPublished": 125,
+      "corrected": 125,
+      "denominatorAsPublished": 13,
+      "denominatorCorrected": 13,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_firm_hourly",
+      "key": "general",
+      "asPublished": 278,
+      "corrected": 264,
+      "denominatorAsPublished": 336,
+      "denominatorCorrected": 336,
+      "unit": "listings"
+    },
+    {
+      "dimension": "profession_range_general",
+      "key": "minHourly",
+      "asPublished": 2,
+      "corrected": 2,
+      "denominatorAsPublished": 278,
+      "denominatorCorrected": 264,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_general",
+      "key": "p25Hourly",
+      "asPublished": 46.625,
+      "corrected": 45.375,
+      "denominatorAsPublished": 278,
+      "denominatorCorrected": 264,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_general",
+      "key": "medianHourly",
+      "asPublished": 72.5,
+      "corrected": 70,
+      "denominatorAsPublished": 278,
+      "denominatorCorrected": 264,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_general",
+      "key": "p75Hourly",
+      "asPublished": 92.5,
+      "corrected": 90,
+      "denominatorAsPublished": 278,
+      "denominatorCorrected": 264,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "profession_range_general",
+      "key": "maxHourly",
+      "asPublished": 380,
+      "corrected": 380,
+      "denominatorAsPublished": 278,
+      "denominatorCorrected": 264,
+      "unit": "USD per labor hour"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "firm_hourly",
+      "asPublished": 709,
+      "corrected": 687,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "qualified_or_variable",
+      "asPublished": 7,
+      "corrected": 29,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "advertised_ceiling",
+      "asPublished": 287,
+      "corrected": 267,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "non_hourly_salary_or_full_time",
+      "asPublished": 3,
+      "corrected": 3,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "fixed_or_project",
+      "asPublished": 22,
+      "corrected": 7,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "pay_not_shown",
+      "asPublished": 0,
+      "corrected": 0,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "referral_bonus_or_reward_only",
+      "asPublished": 0,
+      "corrected": 0,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "suspicious_or_needs_review",
+      "asPublished": 2,
+      "corrected": 2,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "unparseable",
+      "asPublished": 52,
+      "corrected": 34,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "pay_classification",
+      "key": "babel_audio_production_unit",
+      "asPublished": null,
+      "corrected": 53,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_production_basis",
+      "key": "audio_hour_ceiling",
+      "asPublished": null,
+      "corrected": 20,
+      "denominatorAsPublished": null,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_production_basis",
+      "key": "audio_hour_rate",
+      "asPublished": null,
+      "corrected": 1,
+      "denominatorAsPublished": null,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_production_basis",
+      "key": "recorded_hour_rate",
+      "asPublished": null,
+      "corrected": 32,
+      "denominatorAsPublished": null,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_eligibility_scope",
+      "key": "remote_country_limited",
+      "asPublished": 19,
+      "corrected": 12,
+      "denominatorAsPublished": 53,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_eligibility_scope",
+      "key": "remote_region_limited",
+      "asPublished": 7,
+      "corrected": 0,
+      "denominatorAsPublished": 53,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_eligibility_scope",
+      "key": "remote_worldwide",
+      "asPublished": 27,
+      "corrected": 0,
+      "denominatorAsPublished": 53,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_eligibility_scope",
+      "key": "remote_unspecified",
+      "asPublished": 0,
+      "corrected": 41,
+      "denominatorAsPublished": 53,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_country_allowlists",
+      "key": "country_allowlist_unspecified",
+      "asPublished": null,
+      "corrected": 41,
+      "denominatorAsPublished": null,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_country_allowlists",
+      "key": "multiple_countries",
+      "asPublished": null,
+      "corrected": 9,
+      "denominatorAsPublished": null,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "babel_country_allowlists",
+      "key": "one_country",
+      "asPublished": null,
+      "corrected": 3,
+      "denominatorAsPublished": null,
+      "denominatorCorrected": 53,
+      "unit": "listings"
+    },
+    {
+      "dimension": "labor_hour_ceiling",
+      "key": "qualifying_listings",
+      "asPublished": 266,
+      "corrected": 266,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "location_text_indicator",
+      "key": "locationShown",
+      "asPublished": 1082,
+      "corrected": 1082,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "location_text_indicator",
+      "key": "remote",
+      "asPublished": 1080,
+      "corrected": 1080,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    },
+    {
+      "dimension": "location_text_indicator",
+      "key": "usCaution",
+      "asPublished": 166,
+      "corrected": 166,
+      "denominatorAsPublished": 1082,
+      "denominatorCorrected": 1082,
+      "unit": "listings"
+    }
+  ],
+  "notes": [
+    "Null means the original edition did not report that value separately or a corrected distribution is suppressed below 10 qualifying observations.",
+    "Original Babel eligibility scopes are derived labels reproduced with the original classifiers.",
+    "The Babel production unit category covers only the 53 exactly matched Babel Audio rows. The same 1,082 listings are used before and after."
+  ]
+}
