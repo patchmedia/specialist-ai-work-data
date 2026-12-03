@@ -1,0 +1,128 @@
+dimension,key,as_published,corrected,denominator_as_published,denominator_corrected,unit
+inventory,reviewed_listings,1082,1082,1082,1082,listings
+all_firm_hourly,qualifying_listings,709,687,1082,1082,listings
+all_firm_hourly,minHourly,2,2,709,687,USD per labor hour
+all_firm_hourly,p25Hourly,50,50,709,687,USD per labor hour
+all_firm_hourly,medianHourly,75,75,709,687,USD per labor hour
+all_firm_hourly,p75Hourly,100,100,709,687,USD per labor hour
+all_firm_hourly,maxHourly,380,380,709,687,USD per labor hour
+platform_firm_hourly,mercor,233,233,269,269,listings
+platform_range_mercor,minHourly,15,15,233,233,USD per labor hour
+platform_range_mercor,p25Hourly,55,55,233,233,USD per labor hour
+platform_range_mercor,medianHourly,80,80,233,233,USD per labor hour
+platform_range_mercor,p75Hourly,100,100,233,233,USD per labor hour
+platform_range_mercor,maxHourly,380,380,233,233,USD per labor hour
+platform_firm_hourly,micro1,432,432,433,433,listings
+platform_range_micro1,minHourly,6,6,432,432,USD per labor hour
+platform_range_micro1,p25Hourly,45,45,432,432,USD per labor hour
+platform_range_micro1,medianHourly,72.5,72.5,432,432,USD per labor hour
+platform_range_micro1,p75Hourly,100,100,432,432,USD per labor hour
+platform_range_micro1,maxHourly,300,300,432,432,USD per labor hour
+platform_firm_hourly,sme-careers,3,3,270,270,listings
+platform_firm_hourly,terac,11,11,18,18,listings
+platform_range_terac,minHourly,2,2,11,11,USD per labor hour
+platform_range_terac,p25Hourly,30,30,11,11,USD per labor hour
+platform_range_terac,medianHourly,85,85,11,11,USD per labor hour
+platform_range_terac,p75Hourly,104.5,104.5,11,11,USD per labor hour
+platform_range_terac,maxHourly,150,150,11,11,USD per labor hour
+platform_firm_hourly,babel-audio,0,0,53,53,listings
+platform_firm_hourly,rex,30,8,39,39,listings
+platform_range_rex,minHourly,15,,30,8,USD per labor hour
+platform_range_rex,p25Hourly,71.25,,30,8,USD per labor hour
+platform_range_rex,medianHourly,92.5,,30,8,USD per labor hour
+platform_range_rex,p75Hourly,100,,30,8,USD per labor hour
+platform_range_rex,maxHourly,120,,30,8,USD per labor hour
+provider_concentration,mercor_micro1_of_all_firm,665,665,709,687,listings
+provider_concentration,mercor_micro1_of_inventory,702,702,1082,1082,listings
+provider_concentration,mercor_micro1_disclosure,665,665,702,702,listings
+provider_concentration,other_provider_disclosure,44,22,380,380,listings
+profession_firm_hourly,software,74,67,130,130,listings
+profession_range_software,minHourly,17.5,17.5,74,67,USD per labor hour
+profession_range_software,p25Hourly,65,65,74,67,USD per labor hour
+profession_range_software,medianHourly,77.5,75,74,67,USD per labor hour
+profession_range_software,p75Hourly,90,90,74,67,USD per labor hour
+profession_range_software,maxHourly,150,150,74,67,USD per labor hour
+profession_firm_hourly,legal,69,69,79,79,listings
+profession_range_legal,minHourly,32.5,32.5,69,69,USD per labor hour
+profession_range_legal,p25Hourly,90,90,69,69,USD per labor hour
+profession_range_legal,medianHourly,105,105,69,69,USD per labor hour
+profession_range_legal,p75Hourly,125,125,69,69,USD per labor hour
+profession_range_legal,maxHourly,270,270,69,69,USD per labor hour
+profession_firm_hourly,medical,55,54,66,66,listings
+profession_range_medical,minHourly,26,26,55,54,USD per labor hour
+profession_range_medical,p25Hourly,60,61.25,55,54,USD per labor hour
+profession_range_medical,medianHourly,102.5,105,55,54,USD per labor hour
+profession_range_medical,p75Hourly,150,150,55,54,USD per labor hour
+profession_range_medical,maxHourly,350,350,55,54,USD per labor hour
+profession_firm_hourly,finance,41,41,54,54,listings
+profession_range_finance,minHourly,40,40,41,41,USD per labor hour
+profession_range_finance,p25Hourly,70,70,41,41,USD per labor hour
+profession_range_finance,medianHourly,85,85,41,41,USD per labor hour
+profession_range_finance,p75Hourly,90,90,41,41,USD per labor hour
+profession_range_finance,maxHourly,237.5,237.5,41,41,USD per labor hour
+profession_firm_hourly,writing,41,41,44,44,listings
+profession_range_writing,minHourly,9,9,41,41,USD per labor hour
+profession_range_writing,p25Hourly,33,33,41,41,USD per labor hour
+profession_range_writing,medianHourly,45,45,41,41,USD per labor hour
+profession_range_writing,p75Hourly,60,60,41,41,USD per labor hour
+profession_range_writing,maxHourly,130,130,41,41,USD per labor hour
+profession_firm_hourly,language,51,51,208,208,listings
+profession_range_language,minHourly,12.5,12.5,51,51,USD per labor hour
+profession_range_language,p25Hourly,30.5,30.5,51,51,USD per labor hour
+profession_range_language,medianHourly,42,42,51,51,USD per labor hour
+profession_range_language,p75Hourly,50,50,51,51,USD per labor hour
+profession_range_language,maxHourly,100,100,51,51,USD per labor hour
+profession_firm_hourly,research,61,61,90,90,listings
+profession_range_research,minHourly,32,32,61,61,USD per labor hour
+profession_range_research,p25Hourly,70,70,61,61,USD per labor hour
+profession_range_research,medianHourly,90,90,61,61,USD per labor hour
+profession_range_research,p75Hourly,110,110,61,61,USD per labor hour
+profession_range_research,maxHourly,300,300,61,61,USD per labor hour
+profession_firm_hourly,engineering,16,16,37,37,listings
+profession_range_engineering,minHourly,50,50,16,16,USD per labor hour
+profession_range_engineering,p25Hourly,52.5,52.5,16,16,USD per labor hour
+profession_range_engineering,medianHourly,75,75,16,16,USD per labor hour
+profession_range_engineering,p75Hourly,90.625,90.625,16,16,USD per labor hour
+profession_range_engineering,maxHourly,110,110,16,16,USD per labor hour
+profession_firm_hourly,design,10,10,18,18,listings
+profession_range_design,minHourly,15,15,10,10,USD per labor hour
+profession_range_design,p25Hourly,35,35,10,10,USD per labor hour
+profession_range_design,medianHourly,35,35,10,10,USD per labor hour
+profession_range_design,p75Hourly,35,35,10,10,USD per labor hour
+profession_range_design,maxHourly,95,95,10,10,USD per labor hour
+profession_firm_hourly,business,13,13,20,20,listings
+profession_range_business,minHourly,55,55,13,13,USD per labor hour
+profession_range_business,p25Hourly,67.5,67.5,13,13,USD per labor hour
+profession_range_business,medianHourly,80,80,13,13,USD per labor hour
+profession_range_business,p75Hourly,90,90,13,13,USD per labor hour
+profession_range_business,maxHourly,125,125,13,13,USD per labor hour
+profession_firm_hourly,general,278,264,336,336,listings
+profession_range_general,minHourly,2,2,278,264,USD per labor hour
+profession_range_general,p25Hourly,46.625,45.375,278,264,USD per labor hour
+profession_range_general,medianHourly,72.5,70,278,264,USD per labor hour
+profession_range_general,p75Hourly,92.5,90,278,264,USD per labor hour
+profession_range_general,maxHourly,380,380,278,264,USD per labor hour
+pay_classification,firm_hourly,709,687,1082,1082,listings
+pay_classification,qualified_or_variable,7,29,1082,1082,listings
+pay_classification,advertised_ceiling,287,267,1082,1082,listings
+pay_classification,non_hourly_salary_or_full_time,3,3,1082,1082,listings
+pay_classification,fixed_or_project,22,7,1082,1082,listings
+pay_classification,pay_not_shown,0,0,1082,1082,listings
+pay_classification,referral_bonus_or_reward_only,0,0,1082,1082,listings
+pay_classification,suspicious_or_needs_review,2,2,1082,1082,listings
+pay_classification,unparseable,52,34,1082,1082,listings
+pay_classification,babel_audio_production_unit,,53,1082,1082,listings
+babel_production_basis,audio_hour_ceiling,,20,,53,listings
+babel_production_basis,audio_hour_rate,,1,,53,listings
+babel_production_basis,recorded_hour_rate,,32,,53,listings
+babel_eligibility_scope,remote_country_limited,19,12,53,53,listings
+babel_eligibility_scope,remote_region_limited,7,0,53,53,listings
+babel_eligibility_scope,remote_worldwide,27,0,53,53,listings
+babel_eligibility_scope,remote_unspecified,0,41,53,53,listings
+babel_country_allowlists,country_allowlist_unspecified,,41,,53,listings
+babel_country_allowlists,multiple_countries,,9,,53,listings
+babel_country_allowlists,one_country,,3,,53,listings
+labor_hour_ceiling,qualifying_listings,266,266,1082,1082,listings
+location_text_indicator,locationShown,1082,1082,1082,1082,listings
+location_text_indicator,remote,1080,1080,1082,1082,listings
+location_text_indicator,usCaution,166,166,1082,1082,listings
