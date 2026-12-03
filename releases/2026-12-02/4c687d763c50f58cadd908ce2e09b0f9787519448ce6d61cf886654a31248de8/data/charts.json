@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "reportingDate": "2026-12-02",
+  "datasetRevision": "20260831020000_add_acquisition_landing_path",
+  "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+  "methodologyUrl": "https://specialistaiwork.com/methodology",
+  "underlyingJsonUrl": "https://specialistaiwork.com/api/research/ai-work-charts.json",
+  "underlyingCsvUrl": "https://specialistaiwork.com/api/research/ai-work-findings.csv",
+  "citationUrl": "https://specialistaiwork.com/cite-specialist-ai-work",
+  "charts": [
+    {
+      "id": "platform-coverage",
+      "title": "Current reviewed opportunities by platform",
+      "caption": "Platform coverage across 1082 current reviewed opportunities as of 2026-12-02.",
+      "sampleSize": 1082,
+      "unit": "opportunities",
+      "data": [
+        {
+          "key": "mercor",
+          "label": "Mercor",
+          "value": 269
+        },
+        {
+          "key": "micro1",
+          "label": "Micro1",
+          "value": 433
+        },
+        {
+          "key": "sme-careers",
+          "label": "SME Careers",
+          "value": 270
+        },
+        {
+          "key": "terac",
+          "label": "Terac",
+          "value": 18
+        },
+        {
+          "key": "babel-audio",
+          "label": "Babel Audio",
+          "value": 53
+        },
+        {
+          "key": "rex",
+          "label": "REX / RemoExperts",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "id": "profession-coverage",
+      "title": "Current reviewed opportunities by profession",
+      "caption": "Profession coverage across 1082 current reviewed opportunities as of 2026-12-02.",
+      "sampleSize": 1082,
+      "unit": "opportunities",
+      "data": [
+        {
+          "key": "software",
+          "label": "Software engineering",
+          "value": 130
+        },
+        {
+          "key": "legal",
+          "label": "Legal",
+          "value": 79
+        },
+        {
+          "key": "medical",
+          "label": "Medical",
+          "value": 66
+        },
+        {
+          "key": "finance",
+          "label": "Finance",
+          "value": 54
+        },
+        {
+          "key": "writing",
+          "label": "Writing and editing",
+          "value": 44
+        },
+        {
+          "key": "language",
+          "label": "Language and bilingual",
+          "value": 208
+        },
+        {
+          "key": "research",
+          "label": "Research and academia",
+          "value": 90
+        },
+        {
+          "key": "engineering",
+          "label": "Engineering",
+          "value": 37
+        },
+        {
+          "key": "design",
+          "label": "Design & creative",
+          "value": 18
+        },
+        {
+          "key": "business",
+          "label": "Business & operations",
+          "value": 20
+        },
+        {
+          "key": "general",
+          "label": "General professional",
+          "value": 336
+        }
+      ]
+    },
+    {
+      "id": "pay-classification",
+      "title": "How advertised pay is described",
+      "caption": "Pay descriptions across 1082 current reviewed opportunities as of 2026-12-02; advertised maxima are not treated as typical earnings.",
+      "sampleSize": 1082,
+      "unit": "opportunities",
+      "data": [
+        {
+          "key": "firm_hourly",
+          "label": "Firm hourly pay",
+          "value": 709
+        },
+        {
+          "key": "qualified_or_variable",
+          "label": "Variable/qualified pay",
+          "value": 7
+        },
+        {
+          "key": "advertised_ceiling",
+          "label": "Advertised ceiling",
+          "value": 287
+        },
+        {
+          "key": "non_hourly_salary_or_full_time",
+          "label": "Salary/full-time style pay",
+          "value": 3
+        },
+        {
+          "key": "fixed_or_project",
+          "label": "Fixed/project pay",
+          "value": 22
+        },
+        {
+          "key": "pay_not_shown",
+          "label": "Pay not shown",
+          "value": 0
+        },
+        {
+          "key": "referral_bonus_or_reward_only",
+          "label": "Referral reward only",
+          "value": 0
+        },
+        {
+          "key": "suspicious_or_needs_review",
+          "label": "Needs pay review",
+          "value": 2
+        },
+        {
+          "key": "unparseable",
+          "label": "Needs pay review",
+          "value": 52
+        }
+      ]
+    },
+    {
+      "id": "language-coverage",
+      "title": "Language-role guide matches",
+      "caption": "Language-guide matches among current reviewed roles as of 2026-12-02. A listing can match more than one language guide.",
+      "sampleSize": 1082,
+      "unit": "guide matches",
+      "data": [
+        {
+          "key": "vietnamese",
+          "label": "Vietnamese",
+          "value": 5
+        },
+        {
+          "key": "mandarin-chinese",
+          "label": "Mandarin / Chinese",
+          "value": 10
+        },
+        {
+          "key": "spanish",
+          "label": "Spanish",
+          "value": 19
+        },
+        {
+          "key": "french",
+          "label": "French",
+          "value": 13
+        },
+        {
+          "key": "german",
+          "label": "German",
+          "value": 15
+        },
+        {
+          "key": "dutch",
+          "label": "Dutch",
+          "value": 6
+        },
+        {
+          "key": "japanese",
+          "label": "Japanese",
+          "value": 6
+        },
+        {
+          "key": "korean",
+          "label": "Korean",
+          "value": 7
+        },
+        {
+          "key": "thai",
+          "label": "Thai",
+          "value": 6
+        }
+      ]
+    }
+  ],
+  "etag": "04689683b21442e61fd6693b27428407077785b6855a1c47d2e0e564a3e8d569"
+}

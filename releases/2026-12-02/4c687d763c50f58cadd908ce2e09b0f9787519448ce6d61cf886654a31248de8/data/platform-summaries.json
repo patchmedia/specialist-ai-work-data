@@ -1,0 +1,197 @@
+{
+  "reportingDate": "2026-12-02",
+  "datasetRevision": "20260831020000_add_acquisition_landing_path",
+  "datasetFingerprint": "4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8",
+  "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+  "denominator": 1082,
+  "coverage": [
+    {
+      "slug": "mercor",
+      "displayName": "Mercor",
+      "count": 269
+    },
+    {
+      "slug": "handshake",
+      "displayName": "Handshake",
+      "count": 0
+    },
+    {
+      "slug": "micro1",
+      "displayName": "Micro1",
+      "count": 433
+    },
+    {
+      "slug": "alignerr",
+      "displayName": "Alignerr",
+      "count": 0
+    },
+    {
+      "slug": "sme-careers",
+      "displayName": "SME Careers",
+      "count": 270
+    },
+    {
+      "slug": "terac",
+      "displayName": "Terac",
+      "count": 18
+    },
+    {
+      "slug": "babel-audio",
+      "displayName": "Babel Audio",
+      "count": 53
+    },
+    {
+      "slug": "rex",
+      "displayName": "REX / RemoExperts",
+      "count": 39
+    }
+  ],
+  "payTransparency": [
+    {
+      "key": "mercor",
+      "label": "Mercor",
+      "withParseablePay": 233,
+      "total": 269,
+      "percent": 87,
+      "insufficient": false
+    },
+    {
+      "key": "handshake",
+      "label": "Handshake",
+      "withParseablePay": 0,
+      "total": 0,
+      "percent": null,
+      "insufficient": true
+    },
+    {
+      "key": "micro1",
+      "label": "Micro1",
+      "withParseablePay": 432,
+      "total": 433,
+      "percent": 100,
+      "insufficient": false
+    },
+    {
+      "key": "alignerr",
+      "label": "Alignerr",
+      "withParseablePay": 0,
+      "total": 0,
+      "percent": null,
+      "insufficient": true
+    },
+    {
+      "key": "sme-careers",
+      "label": "SME Careers",
+      "withParseablePay": 3,
+      "total": 270,
+      "percent": 1,
+      "insufficient": false
+    },
+    {
+      "key": "terac",
+      "label": "Terac",
+      "withParseablePay": 11,
+      "total": 18,
+      "percent": 61,
+      "insufficient": false
+    },
+    {
+      "key": "babel-audio",
+      "label": "Babel Audio",
+      "withParseablePay": 0,
+      "total": 53,
+      "percent": 0,
+      "insufficient": false
+    },
+    {
+      "key": "rex",
+      "label": "REX / RemoExperts",
+      "withParseablePay": 30,
+      "total": 39,
+      "percent": 77,
+      "insufficient": false
+    }
+  ],
+  "pay": [
+    {
+      "slug": "mercor",
+      "label": "Mercor",
+      "pay": {
+        "n": 233,
+        "minHourly": 15,
+        "p25Hourly": 55,
+        "medianHourly": 80,
+        "p75Hourly": 100,
+        "maxHourly": 380
+      }
+    },
+    {
+      "slug": "handshake",
+      "label": "Handshake",
+      "pay": {
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "micro1",
+      "label": "Micro1",
+      "pay": {
+        "n": 432,
+        "minHourly": 6,
+        "p25Hourly": 45,
+        "medianHourly": 72.5,
+        "p75Hourly": 100,
+        "maxHourly": 300
+      }
+    },
+    {
+      "slug": "alignerr",
+      "label": "Alignerr",
+      "pay": {
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "sme-careers",
+      "label": "SME Careers",
+      "pay": {
+        "n": 3,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "terac",
+      "label": "Terac",
+      "pay": {
+        "n": 11,
+        "minHourly": 2,
+        "p25Hourly": 30,
+        "medianHourly": 85,
+        "p75Hourly": 104.5,
+        "maxHourly": 150
+      }
+    },
+    {
+      "slug": "babel-audio",
+      "label": "Babel Audio",
+      "pay": {
+        "n": 0,
+        "insufficient": true
+      }
+    },
+    {
+      "slug": "rex",
+      "label": "REX / RemoExperts",
+      "pay": {
+        "n": 30,
+        "minHourly": 15,
+        "p25Hourly": 71.25,
+        "medianHourly": 92.5,
+        "p75Hourly": 100,
+        "maxHourly": 120
+      }
+    }
+  ]
+}

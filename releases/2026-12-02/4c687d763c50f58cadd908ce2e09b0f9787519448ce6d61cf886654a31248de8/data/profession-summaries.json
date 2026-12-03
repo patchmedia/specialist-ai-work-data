@@ -1,0 +1,288 @@
+{
+  "reportingDate": "2026-12-02",
+  "datasetRevision": "20260831020000_add_acquisition_landing_path",
+  "datasetFingerprint": "4c687d763c50f58cadd908ce2e09b0f9787519448ce6d61cf886654a31248de8",
+  "inventoryFingerprint": "776b6542fd1a7eb49594803e1b7ad05798a35c2cdbe9381657588a11eeb8aa1f",
+  "denominator": 1082,
+  "coverage": [
+    {
+      "slug": "software",
+      "label": "Software engineering",
+      "count": 130
+    },
+    {
+      "slug": "legal",
+      "label": "Legal",
+      "count": 79
+    },
+    {
+      "slug": "medical",
+      "label": "Medical",
+      "count": 66
+    },
+    {
+      "slug": "finance",
+      "label": "Finance",
+      "count": 54
+    },
+    {
+      "slug": "writing",
+      "label": "Writing and editing",
+      "count": 44
+    },
+    {
+      "slug": "language",
+      "label": "Language and bilingual",
+      "count": 208
+    },
+    {
+      "slug": "research",
+      "label": "Research and academia",
+      "count": 90
+    },
+    {
+      "slug": "engineering",
+      "label": "Engineering",
+      "count": 37
+    },
+    {
+      "slug": "design",
+      "label": "Design & creative",
+      "count": 18
+    },
+    {
+      "slug": "business",
+      "label": "Business & operations",
+      "count": 20
+    },
+    {
+      "slug": "general",
+      "label": "General professional",
+      "count": 336
+    }
+  ],
+  "payTransparency": [
+    {
+      "key": "software",
+      "label": "Software engineering",
+      "withParseablePay": 74,
+      "total": 130,
+      "percent": 57,
+      "insufficient": false
+    },
+    {
+      "key": "legal",
+      "label": "Legal",
+      "withParseablePay": 69,
+      "total": 79,
+      "percent": 87,
+      "insufficient": false
+    },
+    {
+      "key": "medical",
+      "label": "Medical",
+      "withParseablePay": 55,
+      "total": 66,
+      "percent": 83,
+      "insufficient": false
+    },
+    {
+      "key": "finance",
+      "label": "Finance",
+      "withParseablePay": 41,
+      "total": 54,
+      "percent": 76,
+      "insufficient": false
+    },
+    {
+      "key": "writing",
+      "label": "Writing and editing",
+      "withParseablePay": 41,
+      "total": 44,
+      "percent": 93,
+      "insufficient": false
+    },
+    {
+      "key": "language",
+      "label": "Language and bilingual",
+      "withParseablePay": 51,
+      "total": 208,
+      "percent": 25,
+      "insufficient": false
+    },
+    {
+      "key": "research",
+      "label": "Research and academia",
+      "withParseablePay": 61,
+      "total": 90,
+      "percent": 68,
+      "insufficient": false
+    },
+    {
+      "key": "engineering",
+      "label": "Engineering",
+      "withParseablePay": 16,
+      "total": 37,
+      "percent": 43,
+      "insufficient": false
+    },
+    {
+      "key": "design",
+      "label": "Design & creative",
+      "withParseablePay": 10,
+      "total": 18,
+      "percent": 56,
+      "insufficient": false
+    },
+    {
+      "key": "business",
+      "label": "Business & operations",
+      "withParseablePay": 13,
+      "total": 20,
+      "percent": 65,
+      "insufficient": false
+    },
+    {
+      "key": "general",
+      "label": "General professional",
+      "withParseablePay": 278,
+      "total": 336,
+      "percent": 83,
+      "insufficient": false
+    }
+  ],
+  "pay": [
+    {
+      "slug": "software",
+      "label": "Software engineering",
+      "pay": {
+        "n": 74,
+        "minHourly": 17.5,
+        "p25Hourly": 65,
+        "medianHourly": 77.5,
+        "p75Hourly": 90,
+        "maxHourly": 150
+      }
+    },
+    {
+      "slug": "legal",
+      "label": "Legal",
+      "pay": {
+        "n": 69,
+        "minHourly": 32.5,
+        "p25Hourly": 90,
+        "medianHourly": 105,
+        "p75Hourly": 125,
+        "maxHourly": 270
+      }
+    },
+    {
+      "slug": "medical",
+      "label": "Medical",
+      "pay": {
+        "n": 55,
+        "minHourly": 26,
+        "p25Hourly": 60,
+        "medianHourly": 102.5,
+        "p75Hourly": 150,
+        "maxHourly": 350
+      }
+    },
+    {
+      "slug": "finance",
+      "label": "Finance",
+      "pay": {
+        "n": 41,
+        "minHourly": 40,
+        "p25Hourly": 70,
+        "medianHourly": 85,
+        "p75Hourly": 90,
+        "maxHourly": 237.5
+      }
+    },
+    {
+      "slug": "writing",
+      "label": "Writing and editing",
+      "pay": {
+        "n": 41,
+        "minHourly": 9,
+        "p25Hourly": 33,
+        "medianHourly": 45,
+        "p75Hourly": 60,
+        "maxHourly": 130
+      }
+    },
+    {
+      "slug": "language",
+      "label": "Language and bilingual",
+      "pay": {
+        "n": 51,
+        "minHourly": 12.5,
+        "p25Hourly": 30.5,
+        "medianHourly": 42,
+        "p75Hourly": 50,
+        "maxHourly": 100
+      }
+    },
+    {
+      "slug": "research",
+      "label": "Research and academia",
+      "pay": {
+        "n": 61,
+        "minHourly": 32,
+        "p25Hourly": 70,
+        "medianHourly": 90,
+        "p75Hourly": 110,
+        "maxHourly": 300
+      }
+    },
+    {
+      "slug": "engineering",
+      "label": "Engineering",
+      "pay": {
+        "n": 16,
+        "minHourly": 50,
+        "p25Hourly": 52.5,
+        "medianHourly": 75,
+        "p75Hourly": 90.625,
+        "maxHourly": 110
+      }
+    },
+    {
+      "slug": "design",
+      "label": "Design & creative",
+      "pay": {
+        "n": 10,
+        "minHourly": 15,
+        "p25Hourly": 35,
+        "medianHourly": 35,
+        "p75Hourly": 35,
+        "maxHourly": 95
+      }
+    },
+    {
+      "slug": "business",
+      "label": "Business & operations",
+      "pay": {
+        "n": 13,
+        "minHourly": 55,
+        "p25Hourly": 67.5,
+        "medianHourly": 80,
+        "p75Hourly": 90,
+        "maxHourly": 125
+      }
+    },
+    {
+      "slug": "general",
+      "label": "General professional",
+      "pay": {
+        "n": 278,
+        "minHourly": 2,
+        "p25Hourly": 46.625,
+        "medianHourly": 72.5,
+        "p75Hourly": 92.5,
+        "maxHourly": 380
+      }
+    }
+  ]
+}
